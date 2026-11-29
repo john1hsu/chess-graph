@@ -6597,6 +6597,119 @@
       ]
     },
     {
+      "@id": "kt:sinquefield-cup",
+      "@type": "kto:Event",
+      "skos:prefLabel": "Sinquefield Cup",
+      "skos:definition": "An annual elite invitational round robin held in Saint Louis since 2013, organised by the Saint Louis Chess Club and named after its founders; since 2015 it has been the signature classical stop of the Grand Chess Tour.",
+      "kto:domain": "events-and-organizations",
+      "dcterms:created": "2026-11-29",
+      "kto:verified": "2026-11-29",
+      "kto:status": "current",
+      "kto:volatile": true,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Wesley So claims his third Sinquefield Cup title",
+          "dcterms:publisher": "FIDE (fide.com news, 20 August 2026)",
+          "schema:url": "https://www.fide.com/wesley-so-claims-his-third-sinquefield-cup-title/",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Grandmaster Wesley So Defends Title, Wins 2026 Sinquefield Cup",
+          "dcterms:publisher": "Grand Chess Tour (official site, press release, 21 August 2026)",
+          "schema:url": "https://grandchesstour.org/news/grandmaster-wesley-so-defends-title-wins-2026-sinquefield-cup/",
+          "kto:sourceType": "official-project"
+        },
+        {
+          "dcterms:title": "Undefeated Caruana Wins 2014 Sinquefield Cup",
+          "dcterms:publisher": "FIDE (Brian Jerauld, Chess Club and Scholastic Center of Saint Louis, 7 September 2014)",
+          "schema:url": "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Wesley So wins 2025 Sinquefield Cup",
+          "dcterms:publisher": "FIDE (fide.com news, 28 August 2025)",
+          "schema:url": "https://www.fide.com/?p=37894",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Carlsen Wins, Takes First Sinquefield Cup",
+          "dcterms:publisher": "Chess.com News (FM Mike Klein, September 2013)",
+          "schema:url": "https://www.chess.com/news/view/carlsen-wins-takes-first-sinquefield-cup-1804",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Aronian Digs Up Old Files To Win 2015 Sinquefield Cup",
+          "dcterms:publisher": "Chess.com News (FM Mike Klein, September 2015)",
+          "schema:url": "https://www.chess.com/news/view/aronian-digs-up-old-files-to-win-2015-sinquefield-cup-4843",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Throwback Thursday: Caruana scores seven wins in a row",
+          "dcterms:publisher": "ChessBase News (Carlos Alberto Colodro, 25 February 2021)",
+          "schema:url": "https://en.chessbase.com/post/throwback-thursday-caruana-sinquefield-cup-2014",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/events-and-organizations/sinquefield-cup.md",
+      "skos:altLabel": [
+        "Sinquefield Cup tournament"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:chess-tournament"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:grand-chess-tour"
+        },
+        {
+          "@id": "kt:saint-louis-chess-club"
+        },
+        {
+          "@id": "kt:round-robin"
+        },
+        {
+          "@id": "kt:armageddon"
+        },
+        {
+          "@id": "kt:norway-chess"
+        },
+        {
+          "@id": "kt:tie-break"
+        }
+      ],
+      "kto:instanceOf": [
+        {
+          "@id": "kt:chess-tournament"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:grand-chess-tour"
+        }
+      ],
+      "kto:organizedBy": [
+        {
+          "@id": "kt:saint-louis-chess-club"
+        }
+      ],
+      "kto:wonBy": [
+        {
+          "@id": "kt:magnus-carlsen"
+        },
+        {
+          "@id": "kt:fabiano-caruana"
+        },
+        {
+          "@id": "kt:levon-aronian"
+        },
+        {
+          "@id": "kt:wesley-so"
+        }
+      ]
+    },
+    {
       "@id": "kt:swiss-system",
       "@type": "kto:Rule",
       "skos:prefLabel": "Swiss system",

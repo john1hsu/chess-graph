@@ -6,21 +6,21 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 |---|---|
 | `kt:world-chess-champion` | `kt:world-chess-championship`, `kt:alexander-alekhine`, `kt:anatoly-karpov`, `kt:bobby-fischer`, `kt:boris-spassky`, `kt:emanuel-lasker`, `kt:garry-kasparov`, `kt:gukesh-dommaraju`, `kt:jose-raul-capablanca`, `kt:magnus-carlsen`, `kt:mikhail-botvinnik`, `kt:mikhail-tal`, `kt:tigran-petrosian`, `kt:viswanathan-anand`, `kt:vladimir-kramnik`, `kt:wilhelm-steinitz` |
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
+| `kt:armageddon` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
+| `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
 | `kt:kings-indian-defence` | `kt:soviet-chess-school`, `kt:pawn-chain`, `kt:david-bronstein` |
 | `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
 | `kt:richard-reti` | `kt:hypermodernism`, `kt:reti-endgame-study`, `kt:reti-endgame-study` |
-| `kt:sinquefield-cup` | `kt:grand-chess-tour`, `kt:grand-chess-tour`, `kt:saint-louis-chess-club` |
 | `kt:albert-zobrist` | `kt:zobrist-hashing`, `kt:zobrist-hashing` |
 | `kt:alexander-kotov` | `kt:calculation`, `kt:candidate-moves` |
 | `kt:alexander-morozevich` | `kt:albin-countergambit`, `kt:chigorin-defence` |
-| `kt:armageddon` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:bratko-kopec-test` | `kt:extended-position-description`, `kt:steven-j-edwards` |
 | `kt:counting-in-pawn-races` | `kt:queen-versus-pawn`, `kt:rule-of-the-square` |
 | `kt:deep-blue` | `kt:singular-extensions`, `kt:deep-blue-versus-kasparov` |
-| `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:hou-yifan` | `kt:womens-world-chess-championship`, `kt:ju-wenjun` |
 | `kt:karpov-versus-unzicker-nice-1974` | `kt:prophylaxis`, `kt:anatoly-karpov` |
 | `kt:knight-versus-pawn` | `kt:queen-versus-pawn`, `kt:two-knights-versus-pawn` |
+| `kt:levon-aronian` | `kt:fide-world-cup`, `kt:sinquefield-cup` |
 | `kt:lionel-kieseritzky` | `kt:immortal-game`, `kt:london-1851` |
 | `kt:luis-ramirez-de-lucena` | `kt:lucena-position`, `kt:smothered-mate` |
 | `kt:marmaduke-wyvill` | `kt:london-1851`, `kt:london-1883` |
@@ -160,7 +160,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:leipzig-1894` | `kt:siegbert-tarrasch` |
 | `kt:leonardo-torres-y-quevedo` | `kt:claude-shannon` |
 | `kt:leonid-yarosh` | `kt:babson-task` |
-| `kt:levon-aronian` | `kt:fide-world-cup` |
 | `kt:london-chess-classic` | `kt:grand-chess-tour` |
 | `kt:london-rules` | `kt:world-chess-championship-1927` |
 | `kt:london-system` | `kt:carlsbad-structure` |
@@ -261,6 +260,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:viktor-korchnoi` | `kt:anatoly-karpov` |
 | `kt:walter-grimshaw` | `kt:grimshaw-theme` |
 | `kt:walter-kintsch` | `kt:long-term-working-memory` |
+| `kt:wesley-so` | `kt:sinquefield-cup` |
 | `kt:william-chase` | `kt:chunking-theory` |
 | `kt:william-davies-evans` | `kt:evans-gambit` |
 | `kt:winawer-variation` | `kt:french-defence` |

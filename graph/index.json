@@ -6082,6 +6082,29 @@
     ]
   },
   {
+    "id": "kt:sinquefield-cup",
+    "title": "Sinquefield Cup",
+    "aliases": [
+      "Sinquefield Cup tournament"
+    ],
+    "type": "Event",
+    "domain": "events-and-organizations",
+    "file": "articles/events-and-organizations/sinquefield-cup.md",
+    "created": "2026-11-29",
+    "verified": "2026-11-29",
+    "volatile": true,
+    "status": "current",
+    "source_urls": [
+      "https://www.fide.com/wesley-so-claims-his-third-sinquefield-cup-title/",
+      "https://grandchesstour.org/news/grandmaster-wesley-so-defends-title-wins-2026-sinquefield-cup/",
+      "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html",
+      "https://www.fide.com/?p=37894",
+      "https://www.chess.com/news/view/carlsen-wins-takes-first-sinquefield-cup-1804",
+      "https://www.chess.com/news/view/aronian-digs-up-old-files-to-win-2015-sinquefield-cup-4843",
+      "https://en.chessbase.com/post/throwback-thursday-caruana-sinquefield-cup-2014"
+    ]
+  },
+  {
     "id": "kt:skewer",
     "title": "Skewer",
     "aliases": [

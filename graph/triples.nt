@@ -6829,6 +6829,36 @@
 <https://github.com/john1hsu/chess-graph/id/singular-extensions> <https://github.com/john1hsu/chess-graph/ontology#fen> "rnbqkbnr/ppppp1pp/8/5p1Q/4P3/8/PPPP1PPP/RNB1KBNR b KQkq - 1 2" .
 <https://github.com/john1hsu/chess-graph/id/singular-extensions> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/singular-extensions> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-18" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Event> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2000/01/rdf-schema#label> "Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#altLabel> "Sinquefield Cup tournament" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-tournament> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#definition> "An annual elite invitational round robin held in Saint Louis since 2013, organised by the Saint Louis Chess Club and named after its founders; since 2015 it has been the signature classical stop of the Grand Chess Tour." .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/armageddon> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/grand-chess-tour> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/norway-chess> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/round-robin> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/saint-louis-chess-club> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/tie-break> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#domain> "events-and-organizations" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#instanceOf> <https://github.com/john1hsu/chess-graph/id/chess-tournament> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#organizedBy> <https://github.com/john1hsu/chess-graph/id/saint-louis-chess-club> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#partOf> <https://github.com/john1hsu/chess-graph/id/grand-chess-tour> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-29" .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#wonBy> <https://github.com/john1hsu/chess-graph/id/fabiano-caruana> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#wonBy> <https://github.com/john1hsu/chess-graph/id/levon-aronian> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#wonBy> <https://github.com/john1hsu/chess-graph/id/magnus-carlsen> .
+<https://github.com/john1hsu/chess-graph/id/sinquefield-cup> <https://github.com/john1hsu/chess-graph/ontology#wonBy> <https://github.com/john1hsu/chess-graph/id/wesley-so> .
 <https://github.com/john1hsu/chess-graph/id/skewer> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/chess-graph/id/skewer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#TacticalMotif> .
 <https://github.com/john1hsu/chess-graph/id/skewer> <http://www.w3.org/2000/01/rdf-schema#label> "Skewer" .
@@ -13968,6 +13998,41 @@
 <https://github.com/john1hsu/chess-graph/id/source/singular-extensions/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/singular-extensions/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/chess-graph/id/source/singular-extensions/s4> <https://schema.org/url> "https://www.chessprogramming.org:443/Singular_Extensions" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> <http://purl.org/dc/terms/publisher> "FIDE (fide.com news, 20 August 2026)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> <http://purl.org/dc/terms/title> "Wesley So claims his third Sinquefield Cup title" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s1> <https://schema.org/url> "https://www.fide.com/wesley-so-claims-his-third-sinquefield-cup-title/" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> <http://purl.org/dc/terms/publisher> "Grand Chess Tour (official site, press release, 21 August 2026)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> <http://purl.org/dc/terms/title> "Grandmaster Wesley So Defends Title, Wins 2026 Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "official-project" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s2> <https://schema.org/url> "https://grandchesstour.org/news/grandmaster-wesley-so-defends-title-wins-2026-sinquefield-cup/" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> <http://purl.org/dc/terms/publisher> "FIDE (Brian Jerauld, Chess Club and Scholastic Center of Saint Louis, 7 September 2014)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> <http://purl.org/dc/terms/title> "Undefeated Caruana Wins 2014 Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s3> <https://schema.org/url> "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> <http://purl.org/dc/terms/publisher> "FIDE (fide.com news, 28 August 2025)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> <http://purl.org/dc/terms/title> "Wesley So wins 2025 Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s4> <https://schema.org/url> "https://www.fide.com/?p=37894" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> <http://purl.org/dc/terms/publisher> "Chess.com News (FM Mike Klein, September 2013)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> <http://purl.org/dc/terms/title> "Carlsen Wins, Takes First Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s5> <https://schema.org/url> "https://www.chess.com/news/view/carlsen-wins-takes-first-sinquefield-cup-1804" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> <http://purl.org/dc/terms/publisher> "Chess.com News (FM Mike Klein, September 2015)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> <http://purl.org/dc/terms/title> "Aronian Digs Up Old Files To Win 2015 Sinquefield Cup" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s6> <https://schema.org/url> "https://www.chess.com/news/view/aronian-digs-up-old-files-to-win-2015-sinquefield-cup-4843" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> <http://purl.org/dc/terms/publisher> "ChessBase News (Carlos Alberto Colodro, 25 February 2021)" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> <http://purl.org/dc/terms/title> "Throwback Thursday: Caruana scores seven wins in a row" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/sinquefield-cup/s7> <https://schema.org/url> "https://en.chessbase.com/post/throwback-thursday-caruana-sinquefield-cup-2014" .
 <https://github.com/john1hsu/chess-graph/id/source/skewer/s1> <http://purl.org/dc/terms/publisher> "English Chess Federation" .
 <https://github.com/john1hsu/chess-graph/id/source/skewer/s1> <http://purl.org/dc/terms/title> "Skewers (Chess Skills leaflet)" .
 <https://github.com/john1hsu/chess-graph/id/source/skewer/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
