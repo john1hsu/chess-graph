@@ -6,7 +6,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 |---|---|
 | `kt:world-chess-champion` | `kt:world-chess-championship`, `kt:alexander-alekhine`, `kt:anatoly-karpov`, `kt:bobby-fischer`, `kt:boris-spassky`, `kt:emanuel-lasker`, `kt:garry-kasparov`, `kt:gukesh-dommaraju`, `kt:jose-raul-capablanca`, `kt:magnus-carlsen`, `kt:mikhail-botvinnik`, `kt:mikhail-tal`, `kt:tigran-petrosian`, `kt:viswanathan-anand`, `kt:vladimir-kramnik`, `kt:wilhelm-steinitz` |
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
-| `kt:armageddon` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
 | `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
 | `kt:kings-indian-defence` | `kt:soviet-chess-school`, `kt:pawn-chain`, `kt:david-bronstein` |
 | `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
@@ -31,6 +30,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:origins-of-chess` | `kt:chaturanga`, `kt:history-of-chess` |
 | `kt:pawn` | `kt:en-passant`, `kt:pawn-promotion` |
 | `kt:philipp-stamma` | `kt:algebraic-notation`, `kt:chess-notation` |
+| `kt:play-off` | `kt:tie-break`, `kt:armageddon` |
 | `kt:praggnanandhaa-rameshbabu` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:reshevsky-versus-petrosian-zurich-1953` | `kt:exchange-sacrifice`, `kt:sacrifice` |
 | `kt:restraint` | `kt:pawn-majority`, `kt:prophylaxis` |
@@ -199,7 +199,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:pillsbury-versus-tarrasch-hastings-1895` | `kt:hastings-1895` |
 | `kt:pirc-defence` | `kt:philidor-defence` |
 | `kt:plachutta-theme` | `kt:novotny-theme` |
-| `kt:play-off` | `kt:tie-break` |
 | `kt:poisoned-pawn` | `kt:trapped-piece` |
 | `kt:poisoned-pawn-variation` | `kt:najdorf-variation` |
 | `kt:priority-and-anticipation` | `kt:codex-of-chess-composition` |

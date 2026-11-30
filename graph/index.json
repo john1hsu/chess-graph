@@ -484,6 +484,34 @@
     ]
   },
   {
+    "id": "kt:armageddon",
+    "title": "Armageddon",
+    "aliases": [
+      "Armageddon game",
+      "Armageddon chess",
+      "Armageddon tie-break",
+      "Armageddon tiebreak",
+      "Armageddon playoff",
+      "Sudden-death game with draw odds"
+    ],
+    "type": "TimeControl",
+    "domain": "rules-and-notation",
+    "file": "articles/rules-and-notation/armageddon.md",
+    "created": "2026-11-30",
+    "verified": "2026-11-30",
+    "volatile": true,
+    "status": "current",
+    "source_urls": [
+      "https://norwaychess.no/reglement-2026/",
+      "https://handbook.fide.com/files/handbook/WorldCup2025Regulations.pdf",
+      "https://norwaychess.no/regulations",
+      "https://durham-repository.worktribe.com/OutputFile/3083631",
+      "https://www.kcl.ac.uk/news/researchers-offer-biblical-solution-to-ties-in-chess",
+      "https://en.chessbase.com/post/carry-on-up-the-armageddon",
+      "https://www.chess.com/news/view/fide-makes-another-format-change-for-world-blitz-championship?page=3"
+    ]
+  },
+  {
     "id": "kt:aron-nimzowitsch",
     "title": "Aron Nimzowitsch",
     "aliases": [

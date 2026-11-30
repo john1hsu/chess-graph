@@ -18103,6 +18103,113 @@
       ]
     },
     {
+      "@id": "kt:armageddon",
+      "@type": "kto:TimeControl",
+      "skos:prefLabel": "Armageddon",
+      "skos:definition": "A single decisive game used to break a tie, in which White receives more clock time but must win, while Black, with less time, is awarded the victory if the game is drawn; organisers set the exact times, increments and colour allocation (by choice, lots or time bidding) in their regulations.",
+      "kto:domain": "rules-and-notation",
+      "dcterms:created": "2026-11-30",
+      "kto:verified": "2026-11-30",
+      "kto:status": "current",
+      "kto:volatile": true,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Reglement 2026: Regulations of the International Chess Tournament, Norway Chess & Norway Chess Women's Tournament (Oslo, 25 May – 5 June 2026)",
+          "dcterms:publisher": "Norway Chess",
+          "schema:url": "https://norwaychess.no/reglement-2026/",
+          "kto:sourceType": "official-project"
+        },
+        {
+          "dcterms:title": "Regulations for the FIDE World Cup 2025 (Goa, 30 October – 27 November 2025)",
+          "dcterms:publisher": "FIDE Handbook",
+          "schema:url": "https://handbook.fide.com/files/handbook/WorldCup2025Regulations.pdf",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Total Chess World Championship Tour Regulations",
+          "dcterms:publisher": "Norway Chess and FIDE",
+          "schema:url": "https://norwaychess.no/regulations",
+          "kto:sourceType": "official-project"
+        },
+        {
+          "dcterms:title": "AI-powered mechanisms as judges: Breaking ties in chess (Nejat Anbarci and Mehmet S. Ismail, PLOS ONE 19(11): e0305905, 2024)",
+          "dcterms:publisher": "Durham University Research Repository",
+          "schema:url": "https://durham-repository.worktribe.com/OutputFile/3083631",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Researchers offer biblical solution to ties in chess",
+          "dcterms:publisher": "King's College London",
+          "schema:url": "https://www.kcl.ac.uk/news/researchers-offer-biblical-solution-to-ties-in-chess",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Carry on up the Armageddon (John Saunders, 7 September 2008)",
+          "dcterms:publisher": "ChessBase",
+          "schema:url": "https://en.chessbase.com/post/carry-on-up-the-armageddon",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "FIDE Introduces Armageddon Rule, Changes World Blitz Championship Format Again (Tarjei J. Svensen)",
+          "dcterms:publisher": "Chess.com",
+          "schema:url": "https://www.chess.com/news/view/fide-makes-another-format-change-for-world-blitz-championship?page=3",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/rules-and-notation/armageddon.md",
+      "skos:altLabel": [
+        "Armageddon game",
+        "Armageddon chess",
+        "Armageddon tie-break",
+        "Armageddon tiebreak",
+        "Armageddon playoff",
+        "Sudden-death game with draw odds"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tie-break"
+        },
+        {
+          "@id": "kt:blitz-chess"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:norway-chess"
+        },
+        {
+          "@id": "kt:fide-world-cup"
+        },
+        {
+          "@id": "kt:chess-clock"
+        },
+        {
+          "@id": "kt:draw"
+        },
+        {
+          "@id": "kt:rapid-chess"
+        },
+        {
+          "@id": "kt:us-chess-championship"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:play-off"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:norway-chess"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:fide-laws-of-chess"
+        }
+      ]
+    },
+    {
       "@id": "kt:blitz-chess",
       "@type": "kto:TimeControl",
       "skos:prefLabel": "Blitz chess",

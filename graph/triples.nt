@@ -538,6 +538,38 @@
 <https://github.com/john1hsu/chess-graph/id/arbiter> <https://github.com/john1hsu/chess-graph/ontology#sanctionedBy> <https://github.com/john1hsu/chess-graph/id/fide> .
 <https://github.com/john1hsu/chess-graph/id/arbiter> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/arbiter> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-11" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#TimeControl> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2000/01/rdf-schema#label> "Armageddon" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Armageddon chess" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Armageddon game" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Armageddon playoff" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Armageddon tie-break" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Armageddon tiebreak" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#altLabel> "Sudden-death game with draw odds" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/blitz-chess> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/tie-break> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#definition> "A single decisive game used to break a tie, in which White receives more clock time but must win, while Black, with less time, is awarded the victory if the game is drawn; organisers set the exact times, increments and colour allocation (by choice, lots or time bidding) in their regulations." .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#prefLabel> "Armageddon" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/chess-clock> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/draw> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/fide-world-cup> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/norway-chess> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/rapid-chess> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/us-chess-championship> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#alternativeTo> <https://github.com/john1hsu/chess-graph/id/play-off> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#domain> "rules-and-notation" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#exemplifiedBy> <https://github.com/john1hsu/chess-graph/id/norway-chess> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#governedBy> <https://github.com/john1hsu/chess-graph/id/fide-laws-of-chess> .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/armageddon> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-30" .
 <https://github.com/john1hsu/chess-graph/id/aron-nimzowitsch> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/chess-graph/id/aron-nimzowitsch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Player> .
 <https://github.com/john1hsu/chess-graph/id/aron-nimzowitsch> <http://www.w3.org/2000/01/rdf-schema#label> "Aron Nimzowitsch" .
@@ -7513,6 +7545,41 @@
 <https://github.com/john1hsu/chess-graph/id/source/arbiter/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/arbiter/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
 <https://github.com/john1hsu/chess-graph/id/source/arbiter/s5> <https://schema.org/url> "https://new.uschess.org/sites/default/files/media/documents/uschess-fide-rules-comparison.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> <http://purl.org/dc/terms/publisher> "Norway Chess" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> <http://purl.org/dc/terms/title> "Reglement 2026: Regulations of the International Chess Tournament, Norway Chess & Norway Chess Women's Tournament (Oslo, 25 May – 5 June 2026)" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "official-project" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s1> <https://schema.org/url> "https://norwaychess.no/reglement-2026/" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> <http://purl.org/dc/terms/publisher> "FIDE Handbook" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> <http://purl.org/dc/terms/title> "Regulations for the FIDE World Cup 2025 (Goa, 30 October – 27 November 2025)" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s2> <https://schema.org/url> "https://handbook.fide.com/files/handbook/WorldCup2025Regulations.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> <http://purl.org/dc/terms/publisher> "Norway Chess and FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> <http://purl.org/dc/terms/title> "Total Chess World Championship Tour Regulations" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "official-project" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s3> <https://schema.org/url> "https://norwaychess.no/regulations" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> <http://purl.org/dc/terms/publisher> "Durham University Research Repository" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> <http://purl.org/dc/terms/title> "AI-powered mechanisms as judges: Breaking ties in chess (Nejat Anbarci and Mehmet S. Ismail, PLOS ONE 19(11): e0305905, 2024)" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s4> <https://schema.org/url> "https://durham-repository.worktribe.com/OutputFile/3083631" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> <http://purl.org/dc/terms/publisher> "King's College London" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> <http://purl.org/dc/terms/title> "Researchers offer biblical solution to ties in chess" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s5> <https://schema.org/url> "https://www.kcl.ac.uk/news/researchers-offer-biblical-solution-to-ties-in-chess" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> <http://purl.org/dc/terms/publisher> "ChessBase" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> <http://purl.org/dc/terms/title> "Carry on up the Armageddon (John Saunders, 7 September 2008)" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s6> <https://schema.org/url> "https://en.chessbase.com/post/carry-on-up-the-armageddon" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> <http://purl.org/dc/terms/publisher> "Chess.com" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> <http://purl.org/dc/terms/title> "FIDE Introduces Armageddon Rule, Changes World Blitz Championship Format Again (Tarjei J. Svensen)" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/armageddon/s7> <https://schema.org/url> "https://www.chess.com/news/view/fide-makes-another-format-change-for-world-blitz-championship?page=3" .
 <https://github.com/john1hsu/chess-graph/id/source/aron-nimzowitsch/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
 <https://github.com/john1hsu/chess-graph/id/source/aron-nimzowitsch/s1> <http://purl.org/dc/terms/title> "Aron Nimzowitsch" .
 <https://github.com/john1hsu/chess-graph/id/source/aron-nimzowitsch/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
