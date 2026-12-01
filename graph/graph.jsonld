@@ -9317,6 +9317,99 @@
       ]
     },
     {
+      "@id": "kt:san-remo-1930",
+      "@type": "kto:Event",
+      "skos:prefLabel": "San Remo 1930",
+      "skos:definition": "The 16-player international round-robin held in the casino at San Remo, Italy, from mid-January to early February 1930, won by world champion Alexander Alekhine with 14/15 (13 wins, 2 draws), three and a half points ahead of Aron Nimzowitsch.",
+      "kto:domain": "history",
+      "dcterms:created": "2026-12-01",
+      "kto:verified": "2026-12-01",
+      "kto:status": "historical",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "International master tournament, San Remo (crosstable, after Wiener Schach-Zeitung 1930)",
+          "dcterms:publisher": "Belgian Chess History",
+          "schema:url": "https://www.belgianchesshistory.be/tournament/international-master-tournament-san-remo/",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "Sanremo 1930 – Il torneo dei giganti (publisher's preview: rounds 3 and 5 with contemporary notes)",
+          "dcterms:publisher": "Enrico Cecchelli; preview PDF on scacco.it",
+          "schema:url": "https://www.scacco.it/data/attachments/1212/anteprima_sanremo_1930.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "At the height of his career: Alekhine wins San Remo 1930 with 14 out of 15 (Johannes Fischer, 15 January 2024)",
+          "dcterms:publisher": "ChessBase News",
+          "schema:url": "https://en.chessbase.com/post/at-the-height-of-his-career-alekhine-wins-san-remo-1930-with-14-out-of-15",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "San Remo (1930), tournament page and standings",
+          "dcterms:publisher": "chessgames.com",
+          "schema:url": "https://www.chessgames.com/perl/chess.pl?tid=79296",
+          "kto:sourceType": "database"
+        },
+        {
+          "dcterms:title": "Sanremo 1930: the chess tournament of champions (6 February 2024)",
+          "dcterms:publisher": "AGI Agenzia Italia",
+          "schema:url": "https://www.agi.it/sport/news/2024-02-06/sanremo-scacchi-torneo-1930-campioni-25161963/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/history/san-remo-1930.md",
+      "skos:altLabel": [
+        "San Remo 1930 chess tournament",
+        "Sanremo 1930",
+        "San Remo International Tournament 1930",
+        "Il torneo dei giganti"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:chess-tournament"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:round-robin"
+        },
+        {
+          "@id": "kt:jose-raul-capablanca"
+        },
+        {
+          "@id": "kt:hastings-1895"
+        },
+        {
+          "@id": "kt:alekhines-gun"
+        }
+      ],
+      "kto:wonBy": [
+        {
+          "@id": "kt:alexander-alekhine"
+        }
+      ],
+      "kto:playedBy": [
+        {
+          "@id": "kt:aron-nimzowitsch"
+        },
+        {
+          "@id": "kt:akiba-rubinstein"
+        },
+        {
+          "@id": "kt:efim-bogoljubov"
+        },
+        {
+          "@id": "kt:edgar-colle"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:alekhine-versus-nimzowitsch-san-remo-1930"
+        }
+      ]
+    },
+    {
       "@id": "kt:shatranj",
       "@type": "kto:Variant",
       "skos:prefLabel": "Shatranj",

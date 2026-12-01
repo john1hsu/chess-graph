@@ -6597,6 +6597,34 @@
 <https://github.com/john1hsu/chess-graph/id/sam-loyd> <https://github.com/john1hsu/chess-graph/ontology#playedIn> <https://github.com/john1hsu/chess-graph/id/paris-1867> .
 <https://github.com/john1hsu/chess-graph/id/sam-loyd> <https://github.com/john1hsu/chess-graph/ontology#status> "historical" .
 <https://github.com/john1hsu/chess-graph/id/sam-loyd> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-18" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Event> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2000/01/rdf-schema#label> "San Remo 1930" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#altLabel> "Il torneo dei giganti" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#altLabel> "San Remo 1930 chess tournament" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#altLabel> "San Remo International Tournament 1930" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#altLabel> "Sanremo 1930" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-tournament> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#definition> "The 16-player international round-robin held in the casino at San Remo, Italy, from mid-January to early February 1930, won by world champion Alexander Alekhine with 14/15 (13 wins, 2 draws), three and a half points ahead of Aron Nimzowitsch." .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#prefLabel> "San Remo 1930" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/alekhines-gun> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/hastings-1895> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/jose-raul-capablanca> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/round-robin> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#domain> "history" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#exemplifiedBy> <https://github.com/john1hsu/chess-graph/id/alekhine-versus-nimzowitsch-san-remo-1930> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#playedBy> <https://github.com/john1hsu/chess-graph/id/akiba-rubinstein> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#playedBy> <https://github.com/john1hsu/chess-graph/id/aron-nimzowitsch> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#playedBy> <https://github.com/john1hsu/chess-graph/id/edgar-colle> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#playedBy> <https://github.com/john1hsu/chess-graph/id/efim-bogoljubov> .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#status> "historical" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-01" .
+<https://github.com/john1hsu/chess-graph/id/san-remo-1930> <https://github.com/john1hsu/chess-graph/ontology#wonBy> <https://github.com/john1hsu/chess-graph/id/alexander-alekhine> .
 <https://github.com/john1hsu/chess-graph/id/selfmate> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/chess-graph/id/selfmate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#ProblemGenre> .
 <https://github.com/john1hsu/chess-graph/id/selfmate> <http://www.w3.org/2000/01/rdf-schema#label> "Selfmate" .
@@ -13795,6 +13823,31 @@
 <https://github.com/john1hsu/chess-graph/id/source/sam-loyd/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/sam-loyd/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
 <https://github.com/john1hsu/chess-graph/id/source/sam-loyd/s5> <https://schema.org/url> "https://en.chessbase.com/post/chessbase-puzzles-loyd-s-steinitz-gambit" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> <http://purl.org/dc/terms/publisher> "Belgian Chess History" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> <http://purl.org/dc/terms/title> "International master tournament, San Remo (crosstable, after Wiener Schach-Zeitung 1930)" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s1> <https://schema.org/url> "https://www.belgianchesshistory.be/tournament/international-master-tournament-san-remo/" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> <http://purl.org/dc/terms/publisher> "Enrico Cecchelli; preview PDF on scacco.it" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> <http://purl.org/dc/terms/title> "Sanremo 1930 – Il torneo dei giganti (publisher's preview: rounds 3 and 5 with contemporary notes)" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s2> <https://schema.org/url> "https://www.scacco.it/data/attachments/1212/anteprima_sanremo_1930.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> <http://purl.org/dc/terms/publisher> "ChessBase News" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> <http://purl.org/dc/terms/title> "At the height of his career: Alekhine wins San Remo 1930 with 14 out of 15 (Johannes Fischer, 15 January 2024)" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s3> <https://schema.org/url> "https://en.chessbase.com/post/at-the-height-of-his-career-alekhine-wins-san-remo-1930-with-14-out-of-15" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> <http://purl.org/dc/terms/publisher> "chessgames.com" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> <http://purl.org/dc/terms/title> "San Remo (1930), tournament page and standings" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "database" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s4> <https://schema.org/url> "https://www.chessgames.com/perl/chess.pl?tid=79296" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> <http://purl.org/dc/terms/publisher> "AGI Agenzia Italia" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> <http://purl.org/dc/terms/title> "Sanremo 1930: the chess tournament of champions (6 February 2024)" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/chess-graph/id/source/san-remo-1930/s5> <https://schema.org/url> "https://www.agi.it/sport/news/2024-02-06/sanremo-scacchi-torneo-1930-campioni-25161963/" .
 <https://github.com/john1hsu/chess-graph/id/source/selfmate/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
 <https://github.com/john1hsu/chess-graph/id/source/selfmate/s1> <http://purl.org/dc/terms/title> "Chess: Chess composition" .
 <https://github.com/john1hsu/chess-graph/id/source/selfmate/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

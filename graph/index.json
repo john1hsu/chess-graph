@@ -5875,6 +5875,30 @@
     ]
   },
   {
+    "id": "kt:san-remo-1930",
+    "title": "San Remo 1930",
+    "aliases": [
+      "San Remo 1930 chess tournament",
+      "Sanremo 1930",
+      "San Remo International Tournament 1930",
+      "Il torneo dei giganti"
+    ],
+    "type": "Event",
+    "domain": "history",
+    "file": "articles/history/san-remo-1930.md",
+    "created": "2026-12-01",
+    "verified": "2026-12-01",
+    "volatile": false,
+    "status": "historical",
+    "source_urls": [
+      "https://www.belgianchesshistory.be/tournament/international-master-tournament-san-remo/",
+      "https://www.scacco.it/data/attachments/1212/anteprima_sanremo_1930.pdf",
+      "https://en.chessbase.com/post/at-the-height-of-his-career-alekhine-wins-san-remo-1930-with-14-out-of-15",
+      "https://www.chessgames.com/perl/chess.pl?tid=79296",
+      "https://www.agi.it/sport/news/2024-02-06/sanremo-scacchi-torneo-1930-campioni-25161963/"
+    ]
+  },
+  {
     "id": "kt:selfmate",
     "title": "Selfmate",
     "aliases": [

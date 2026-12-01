@@ -34,12 +34,12 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:praggnanandhaa-rameshbabu` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:reshevsky-versus-petrosian-zurich-1953` | `kt:exchange-sacrifice`, `kt:sacrifice` |
 | `kt:restraint` | `kt:pawn-majority`, `kt:prophylaxis` |
-| `kt:san-remo-1930` | `kt:alekhine-versus-nimzowitsch-san-remo-1930`, `kt:alexander-alekhine` |
 | `kt:scout-algorithm` | `kt:principal-variation-search`, `kt:principal-variation-search` |
 | `kt:staunton-chess-set` | `kt:lewis-chessmen`, `kt:howard-staunton` |
 | `kt:world-chess-hall-of-fame` | `kt:saint-louis-chess-club`, `kt:sam-loyd` |
 | `kt:abstract-strategy-game` | `kt:chess` |
 | `kt:adolf-albin` | `kt:albin-countergambit` |
+| `kt:akiba-rubinstein` | `kt:san-remo-1930` |
 | `kt:alexey-troitzky` | `kt:two-knights-versus-pawn` |
 | `kt:anand-versus-gelfand-moscow-2012-game-8` | `kt:domination` |
 | `kt:antonin-novotny` | `kt:novotny-theme` |
@@ -84,8 +84,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:ding-versus-gukesh-singapore-2024-game-14` | `kt:gukesh-dommaraju` |
 | `kt:donald-beal` | `kt:null-move-pruning` |
 | `kt:dutch-system` | `kt:swiss-system` |
+| `kt:edgar-colle` | `kt:san-remo-1930` |
 | `kt:edward-lasker` | `kt:descriptive-notation` |
 | `kt:edwin-z-adams` | `kt:adams-versus-torre-new-orleans-1920` |
+| `kt:efim-bogoljubov` | `kt:san-remo-1930` |
 | `kt:englisch-versus-steinitz-london-1883` | `kt:bishop-pair` |
 | `kt:english-attack` | `kt:najdorf-variation` |
 | `kt:english-opening` | `kt:howard-staunton` |
