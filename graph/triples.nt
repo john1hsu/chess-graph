@@ -4466,6 +4466,38 @@
 <https://github.com/john1hsu/chess-graph/id/kings-gambit> <https://github.com/john1hsu/chess-graph/ontology#moves> "1.e4 e5 2.f4" .
 <https://github.com/john1hsu/chess-graph/id/kings-gambit> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/kings-gambit> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-15" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Opening> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2000/01/rdf-schema#label> "King's Indian Defence" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#altLabel> "KID" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#altLabel> "King's Indian Defense" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#altLabel> "King's Indian" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#altLabel> "Kings Indian Defence" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#altLabel> "Kings Indian Defense" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/closed-games> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/indian-defences> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#definition> "A hypermodern defence to 1.d4 built on 1.d4 Nf6 2.c4 g6 with ...Bg7, ...d6 and castling, in which Black lets White build a broad pawn centre and then strikes back, usually with ...e5, often leading to opposite-wing races between White's queenside play and Black's kingside attack." .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#prefLabel> "King's Indian Defence" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/hypermodernism> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/nimzo-indian-defence> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/pawn-chain> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/soviet-chess-school> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/space-advantage> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#championedBy> <https://github.com/john1hsu/chess-graph/id/bobby-fischer> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#championedBy> <https://github.com/john1hsu/chess-graph/id/garry-kasparov> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#championedBy> <https://github.com/john1hsu/chess-graph/id/hikaru-nakamura> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#domain> "openings" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#eco> "E60" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#leadsTo> <https://github.com/john1hsu/chess-graph/id/four-pawns-attack> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#leadsTo> <https://github.com/john1hsu/chess-graph/id/samisch-variation> .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#moves> "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/kings-indian-defence> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-02" .
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#EndgameType> .
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <http://www.w3.org/2000/01/rdf-schema#label> "Knight versus bishop" .
@@ -11603,6 +11635,31 @@
 <https://github.com/john1hsu/chess-graph/id/source/kings-gambit/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/kings-gambit/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
 <https://github.com/john1hsu/chess-graph/id/source/kings-gambit/s6> <https://schema.org/url> "https://learn.chessbase.com/en/page/das-konigsgambit" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> <http://purl.org/dc/terms/publisher> "Sam Collins, Everyman Chess (2017), New In Chess product sample PDF" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> <http://purl.org/dc/terms/title> "The King's Indian Defence: Move by Move (sample pages: introduction, contents and games)" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s1> <https://schema.org/url> "https://www.newinchess.com/media/wysiwyg/product_pdf/7736.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> <http://purl.org/dc/terms/publisher> "Andrew Martin, Everyman Chess, CHESS Magazine shop sample PDF" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> <http://purl.org/dc/terms/title> "First Steps: King's Indian Defence (sample extract)" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s2> <https://schema.org/url> "https://cdn.shopify.com/s/files/1/0080/9284/4094/files/FS__Kings_Indian_Defence_extract.pdf?35" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> <http://purl.org/dc/terms/publisher> "CHESS Magazine shop (chess.co.uk)" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> <http://purl.org/dc/terms/title> "First Steps: The King's Indian Defence – Andrew Martin" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s3> <https://schema.org/url> "https://chess.co.uk/products/first-steps-the-king-s-indian-defence-andrew-martin" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> <http://purl.org/dc/terms/title> "King's Indian Defense" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "reference" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s4> <https://schema.org/url> "https://britannica.com/topic/Kings-Indian-Defense" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> <http://purl.org/dc/terms/publisher> "365Chess.com" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> <http://purl.org/dc/terms/title> "Kings Indian Defense" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "database" .
+<https://github.com/john1hsu/chess-graph/id/source/kings-indian-defence/s5> <https://schema.org/url> "https://365chess.com/chess-openings/Kings-Indian-Defense" .
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s1> <http://purl.org/dc/terms/publisher> "José Raúl Capablanca; Project Gutenberg eBook" .
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s1> <http://purl.org/dc/terms/title> "Chess Fundamentals (1921), Chapter II, 'The Relative Value of Knight and Bishop'" .
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

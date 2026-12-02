@@ -3973,6 +3973,32 @@
     ]
   },
   {
+    "id": "kt:kings-indian-defence",
+    "title": "King's Indian Defence",
+    "aliases": [
+      "King's Indian Defense",
+      "Kings Indian Defence",
+      "Kings Indian Defense",
+      "King's Indian",
+      "KID"
+    ],
+    "type": "Opening",
+    "domain": "openings",
+    "file": "articles/openings/kings-indian-defence.md",
+    "created": "2026-12-02",
+    "verified": "2026-12-02",
+    "volatile": false,
+    "status": "current",
+    "eco": "E60",
+    "source_urls": [
+      "https://www.newinchess.com/media/wysiwyg/product_pdf/7736.pdf",
+      "https://cdn.shopify.com/s/files/1/0080/9284/4094/files/FS__Kings_Indian_Defence_extract.pdf?35",
+      "https://chess.co.uk/products/first-steps-the-king-s-indian-defence-andrew-martin",
+      "https://britannica.com/topic/Kings-Indian-Defense",
+      "https://365chess.com/chess-openings/Kings-Indian-Defense"
+    ]
+  },
+  {
     "id": "kt:knight-versus-bishop",
     "title": "Knight versus bishop",
     "aliases": [

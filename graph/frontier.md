@@ -7,7 +7,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:world-chess-champion` | `kt:world-chess-championship`, `kt:alexander-alekhine`, `kt:anatoly-karpov`, `kt:bobby-fischer`, `kt:boris-spassky`, `kt:emanuel-lasker`, `kt:garry-kasparov`, `kt:gukesh-dommaraju`, `kt:jose-raul-capablanca`, `kt:magnus-carlsen`, `kt:mikhail-botvinnik`, `kt:mikhail-tal`, `kt:tigran-petrosian`, `kt:viswanathan-anand`, `kt:vladimir-kramnik`, `kt:wilhelm-steinitz` |
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
 | `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
-| `kt:kings-indian-defence` | `kt:soviet-chess-school`, `kt:pawn-chain`, `kt:david-bronstein` |
 | `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
 | `kt:richard-reti` | `kt:hypermodernism`, `kt:reti-endgame-study`, `kt:reti-endgame-study` |
 | `kt:albert-zobrist` | `kt:zobrist-hashing`, `kt:zobrist-hashing` |
@@ -16,7 +15,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:bratko-kopec-test` | `kt:extended-position-description`, `kt:steven-j-edwards` |
 | `kt:counting-in-pawn-races` | `kt:queen-versus-pawn`, `kt:rule-of-the-square` |
 | `kt:deep-blue` | `kt:singular-extensions`, `kt:deep-blue-versus-kasparov` |
+| `kt:four-pawns-attack` | `kt:alekhines-defence`, `kt:kings-indian-defence` |
+| `kt:hikaru-nakamura` | `kt:norway-chess`, `kt:kings-indian-defence` |
 | `kt:hou-yifan` | `kt:womens-world-chess-championship`, `kt:ju-wenjun` |
+| `kt:indian-defences` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:karpov-versus-unzicker-nice-1974` | `kt:prophylaxis`, `kt:anatoly-karpov` |
 | `kt:knight-versus-pawn` | `kt:queen-versus-pawn`, `kt:two-knights-versus-pawn` |
 | `kt:levon-aronian` | `kt:fide-world-cup`, `kt:sinquefield-cup` |
@@ -34,6 +36,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:praggnanandhaa-rameshbabu` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:reshevsky-versus-petrosian-zurich-1953` | `kt:exchange-sacrifice`, `kt:sacrifice` |
 | `kt:restraint` | `kt:pawn-majority`, `kt:prophylaxis` |
+| `kt:samisch-variation` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:scout-algorithm` | `kt:principal-variation-search`, `kt:principal-variation-search` |
 | `kt:staunton-chess-set` | `kt:lewis-chessmen`, `kt:howard-staunton` |
 | `kt:world-chess-hall-of-fame` | `kt:saint-louis-chess-club`, `kt:sam-loyd` |
@@ -113,7 +116,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:flank-openings` | `kt:chess-openings` |
 | `kt:four-handed-chaturanga` | `kt:chaturanga` |
 | `kt:four-knights-game` | `kt:berlin-defence` |
-| `kt:four-pawns-attack` | `kt:alekhines-defence` |
 | `kt:francois-antoine-de-legal` | `kt:francois-andre-danican-philidor` |
 | `kt:frank-marshall` | `kt:us-chess-championship` |
 | `kt:friedrich-saemisch` | `kt:saemisch-nimzowitsch-copenhagen-1923` |
@@ -126,12 +128,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hanham-variation` | `kt:philidor-defence` |
 | `kt:hans-berliner` | `kt:horizon-effect` |
 | `kt:harry-nelson-pillsbury` | `kt:hastings-1895` |
-| `kt:hikaru-nakamura` | `kt:norway-chess` |
 | `kt:history-heuristic` | `kt:move-ordering` |
 | `kt:hnefatafl` | `kt:lewis-chessmen` |
 | `kt:horatio-caro` | `kt:caro-kann-defence` |
 | `kt:ian-nepomniachtchi` | `kt:world-blitz-championship` |
-| `kt:indian-defences` | `kt:nimzo-indian-defence` |
 | `kt:international-correspondence-chess-federation` | `kt:chess-organizations` |
 | `kt:international-master` | `kt:fernand-gobet` |
 | `kt:international-master-title` | `kt:grandmaster-title` |
@@ -222,7 +222,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:ruy-lopez-de-segura` | `kt:ruy-lopez` |
 | `kt:saemisch-variation` | `kt:doubled-pawns` |
 | `kt:same-coloured-bishops` | `kt:opposite-coloured-bishops` |
-| `kt:samisch-variation` | `kt:nimzo-indian-defence` |
 | `kt:samuel-boden` | `kt:bodens-mate` |
 | `kt:samuel-reshevsky` | `kt:us-chess-championship` |
 | `kt:sargon` | `kt:static-exchange-evaluation` |

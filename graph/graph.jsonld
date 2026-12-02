@@ -14109,6 +14109,103 @@
       ]
     },
     {
+      "@id": "kt:kings-indian-defence",
+      "@type": "kto:Opening",
+      "skos:prefLabel": "King's Indian Defence",
+      "skos:definition": "A hypermodern defence to 1.d4 built on 1.d4 Nf6 2.c4 g6 with ...Bg7, ...d6 and castling, in which Black lets White build a broad pawn centre and then strikes back, usually with ...e5, often leading to opposite-wing races between White's queenside play and Black's kingside attack.",
+      "kto:domain": "openings",
+      "dcterms:created": "2026-12-02",
+      "kto:verified": "2026-12-02",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The King's Indian Defence: Move by Move (sample pages: introduction, contents and games)",
+          "dcterms:publisher": "Sam Collins, Everyman Chess (2017), New In Chess product sample PDF",
+          "schema:url": "https://www.newinchess.com/media/wysiwyg/product_pdf/7736.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "First Steps: King's Indian Defence (sample extract)",
+          "dcterms:publisher": "Andrew Martin, Everyman Chess, CHESS Magazine shop sample PDF",
+          "schema:url": "https://cdn.shopify.com/s/files/1/0080/9284/4094/files/FS__Kings_Indian_Defence_extract.pdf?35",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "First Steps: The King's Indian Defence – Andrew Martin",
+          "dcterms:publisher": "CHESS Magazine shop (chess.co.uk)",
+          "schema:url": "https://chess.co.uk/products/first-steps-the-king-s-indian-defence-andrew-martin",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "King's Indian Defense",
+          "dcterms:publisher": "Encyclopaedia Britannica",
+          "schema:url": "https://britannica.com/topic/Kings-Indian-Defense",
+          "kto:sourceType": "reference"
+        },
+        {
+          "dcterms:title": "Kings Indian Defense",
+          "dcterms:publisher": "365Chess.com",
+          "schema:url": "https://365chess.com/chess-openings/Kings-Indian-Defense",
+          "kto:sourceType": "database"
+        }
+      ],
+      "kto:file": "articles/openings/kings-indian-defence.md",
+      "skos:altLabel": [
+        "King's Indian Defense",
+        "Kings Indian Defence",
+        "Kings Indian Defense",
+        "King's Indian",
+        "KID"
+      ],
+      "kto:eco": "E60",
+      "kto:moves": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6",
+      "skos:broader": [
+        {
+          "@id": "kt:indian-defences"
+        },
+        {
+          "@id": "kt:closed-games"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pawn-chain"
+        },
+        {
+          "@id": "kt:hypermodernism"
+        },
+        {
+          "@id": "kt:soviet-chess-school"
+        },
+        {
+          "@id": "kt:nimzo-indian-defence"
+        },
+        {
+          "@id": "kt:space-advantage"
+        }
+      ],
+      "kto:championedBy": [
+        {
+          "@id": "kt:hikaru-nakamura"
+        },
+        {
+          "@id": "kt:bobby-fischer"
+        },
+        {
+          "@id": "kt:garry-kasparov"
+        }
+      ],
+      "kto:leadsTo": [
+        {
+          "@id": "kt:samisch-variation"
+        },
+        {
+          "@id": "kt:four-pawns-attack"
+        }
+      ]
+    },
+    {
       "@id": "kt:najdorf-variation",
       "@type": "kto:Variation",
       "skos:prefLabel": "Najdorf Variation",
