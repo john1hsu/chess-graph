@@ -35,7 +35,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:play-off` | `kt:tie-break`, `kt:armageddon` |
 | `kt:praggnanandhaa-rameshbabu` | `kt:grand-chess-tour`, `kt:norway-chess` |
 | `kt:reshevsky-versus-petrosian-zurich-1953` | `kt:exchange-sacrifice`, `kt:sacrifice` |
-| `kt:restraint` | `kt:pawn-majority`, `kt:prophylaxis` |
 | `kt:samisch-variation` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:scout-algorithm` | `kt:principal-variation-search`, `kt:principal-variation-search` |
 | `kt:staunton-chess-set` | `kt:lewis-chessmen`, `kt:howard-staunton` |

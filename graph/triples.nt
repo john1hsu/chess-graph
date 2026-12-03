@@ -6213,6 +6213,37 @@
 <https://github.com/john1hsu/chess-graph/id/removing-the-guard> <https://github.com/john1hsu/chess-graph/ontology#hasPart> <https://github.com/john1hsu/chess-graph/id/overloading> .
 <https://github.com/john1hsu/chess-graph/id/removing-the-guard> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/removing-the-guard> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-16" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#StrategicConcept> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2000/01/rdf-schema#label> "Restraint" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#altLabel> "Hemmung" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#altLabel> "Restrain blockade destroy" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#altLabel> "Restraining pawn advances" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#altLabel> "Restriction" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-strategy> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/pawn-structure> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#definition> "Aron Nimzowitsch's strategy of preventing the enemy pawns, above all a mobile centre or a pawn majority, from advancing at all; the first stage of his sequence \"first restrain, then blockade and finally destroy\"." .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#prefLabel> "Restraint" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/blockade> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/doubled-pawns> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/hypermodernism> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/overprotection> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/pawn-majority> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/prophylaxis> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s1> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s2> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s3> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s4> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s5> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s6> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/restraint/s7> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#counters> <https://github.com/john1hsu/chess-graph/id/pawn-majority> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/aron-nimzowitsch> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#domain> "middlegame-strategy" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#enables> <https://github.com/john1hsu/chess-graph/id/blockade> .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#fen> "r4rk1/pp2b1p1/2n1p1qp/2p5/2P2p1P/2P2NP1/PP2QPK1/R1B2R2 w - - 0 18" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/restraint> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-03" .
 <https://github.com/john1hsu/chess-graph/id/reti-endgame-study> <http://purl.org/dc/terms/created> "2026-11-25" .
 <https://github.com/john1hsu/chess-graph/id/reti-endgame-study> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Game> .
 <https://github.com/john1hsu/chess-graph/id/reti-endgame-study> <http://www.w3.org/2000/01/rdf-schema#label> "Réti endgame study" .
@@ -13470,6 +13501,41 @@
 <https://github.com/john1hsu/chess-graph/id/source/removing-the-guard/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/removing-the-guard/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
 <https://github.com/john1hsu/chess-graph/id/source/removing-the-guard/s5> <https://schema.org/url> "https://chesskid.com/learn/articles/many-ways-to-remove-the-guard" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s1> <http://purl.org/dc/terms/publisher> "Aron Nimzowitsch, Quality Chess (2007 edition)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s1> <http://purl.org/dc/terms/title> "My System (excerpt, with full table of contents)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s1> <https://schema.org/url> "https://qualitychess.co.uk/wp-content/uploads/2024/02/MySystem-excerpt.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s2> <http://purl.org/dc/terms/publisher> "Aron Nimzowitsch, Quality Chess" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s2> <http://purl.org/dc/terms/title> "Chess Praxis: The Praxis of My System (excerpt)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s2> <https://schema.org/url> "https://qualitychess.co.uk/wp-content/uploads/2024/02/ChessPraxis-excerpt.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s3> <http://purl.org/dc/terms/publisher> "Aron Nimzowitsch, transl. Robert Sherwood, New In Chess (2016)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s3> <http://purl.org/dc/terms/title> "My System & Chess Praxis (sample pages)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s3> <https://schema.org/url> "https://www.newinchess.com/media/wysiwyg/product_pdf/9027.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s4> <http://purl.org/dc/terms/publisher> "Edward Winter, Chess Notes" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s4> <http://purl.org/dc/terms/title> "Nimzowitsch's My System" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "reference" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s4> <https://schema.org/url> "https://www.chesshistory.com/winter/extra/mysystem.html" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s5> <http://purl.org/dc/terms/publisher> "Dennis Monokroussos, ChessBase News (21 November 2007)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s5> <http://purl.org/dc/terms/title> "The Nimzowitsch precepts of positional chess" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s5> <https://schema.org/url> "https://en.chessbase.com/post/the-nimzowitsch-precepts-of-positional-che" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s6> <http://purl.org/dc/terms/publisher> "John Watson, jeremysilman.com" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s6> <http://purl.org/dc/terms/title> "My System, with The Blockade and other writings (review)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s6> <https://schema.org/url> "https://www.jeremysilman.com/book-review/my-system/" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s7> <http://purl.org/dc/terms/publisher> "IM Jeremy Silman, Chess.com (2014)" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s7> <http://purl.org/dc/terms/title> "My Favorite Classic Games, Part 11" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/restraint/s7> <https://schema.org/url> "https://www.chess.com/article/view/my-favorite-classic-games-part-11" .
 <https://github.com/john1hsu/chess-graph/id/source/reti-endgame-study/s1> <http://purl.org/dc/terms/publisher> "John Beasley (jsbeasley.co.uk)" .
 <https://github.com/john1hsu/chess-graph/id/source/reti-endgame-study/s1> <http://purl.org/dc/terms/title> "The Chess Endgame Studies of Richard Réti" .
 <https://github.com/john1hsu/chess-graph/id/source/reti-endgame-study/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

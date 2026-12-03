@@ -12214,6 +12214,112 @@
       ]
     },
     {
+      "@id": "kt:restraint",
+      "@type": "kto:StrategicConcept",
+      "skos:prefLabel": "Restraint",
+      "skos:definition": "Aron Nimzowitsch's strategy of preventing the enemy pawns, above all a mobile centre or a pawn majority, from advancing at all; the first stage of his sequence \"first restrain, then blockade and finally destroy\".",
+      "kto:domain": "middlegame-strategy",
+      "dcterms:created": "2026-12-03",
+      "kto:verified": "2026-12-03",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "My System (excerpt, with full table of contents)",
+          "dcterms:publisher": "Aron Nimzowitsch, Quality Chess (2007 edition)",
+          "schema:url": "https://qualitychess.co.uk/wp-content/uploads/2024/02/MySystem-excerpt.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Chess Praxis: The Praxis of My System (excerpt)",
+          "dcterms:publisher": "Aron Nimzowitsch, Quality Chess",
+          "schema:url": "https://qualitychess.co.uk/wp-content/uploads/2024/02/ChessPraxis-excerpt.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "My System & Chess Praxis (sample pages)",
+          "dcterms:publisher": "Aron Nimzowitsch, transl. Robert Sherwood, New In Chess (2016)",
+          "schema:url": "https://www.newinchess.com/media/wysiwyg/product_pdf/9027.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Nimzowitsch's My System",
+          "dcterms:publisher": "Edward Winter, Chess Notes",
+          "schema:url": "https://www.chesshistory.com/winter/extra/mysystem.html",
+          "kto:sourceType": "reference"
+        },
+        {
+          "dcterms:title": "The Nimzowitsch precepts of positional chess",
+          "dcterms:publisher": "Dennis Monokroussos, ChessBase News (21 November 2007)",
+          "schema:url": "https://en.chessbase.com/post/the-nimzowitsch-precepts-of-positional-che",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "My System, with The Blockade and other writings (review)",
+          "dcterms:publisher": "John Watson, jeremysilman.com",
+          "schema:url": "https://www.jeremysilman.com/book-review/my-system/",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "My Favorite Classic Games, Part 11",
+          "dcterms:publisher": "IM Jeremy Silman, Chess.com (2014)",
+          "schema:url": "https://www.chess.com/article/view/my-favorite-classic-games-part-11",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/middlegame-strategy/restraint.md",
+      "skos:altLabel": [
+        "Restriction",
+        "Hemmung",
+        "Restraining pawn advances",
+        "Restrain blockade destroy"
+      ],
+      "kto:fen": "r4rk1/pp2b1p1/2n1p1qp/2p5/2P2p1P/2P2NP1/PP2QPK1/R1B2R2 w - - 0 18",
+      "skos:broader": [
+        {
+          "@id": "kt:chess-strategy"
+        },
+        {
+          "@id": "kt:pawn-structure"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:prophylaxis"
+        },
+        {
+          "@id": "kt:blockade"
+        },
+        {
+          "@id": "kt:pawn-majority"
+        },
+        {
+          "@id": "kt:doubled-pawns"
+        },
+        {
+          "@id": "kt:overprotection"
+        },
+        {
+          "@id": "kt:hypermodernism"
+        }
+      ],
+      "kto:developedBy": [
+        {
+          "@id": "kt:aron-nimzowitsch"
+        }
+      ],
+      "kto:counters": [
+        {
+          "@id": "kt:pawn-majority"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:blockade"
+        }
+      ]
+    },
+    {
       "@id": "kt:rook-on-the-seventh-rank",
       "@type": "kto:StrategicConcept",
       "skos:prefLabel": "Rook on the seventh rank",

@@ -5531,6 +5531,32 @@
     ]
   },
   {
+    "id": "kt:restraint",
+    "title": "Restraint",
+    "aliases": [
+      "Restriction",
+      "Hemmung",
+      "Restraining pawn advances",
+      "Restrain blockade destroy"
+    ],
+    "type": "StrategicConcept",
+    "domain": "middlegame-strategy",
+    "file": "articles/middlegame-strategy/restraint.md",
+    "created": "2026-12-03",
+    "verified": "2026-12-03",
+    "volatile": false,
+    "status": "current",
+    "source_urls": [
+      "https://qualitychess.co.uk/wp-content/uploads/2024/02/MySystem-excerpt.pdf",
+      "https://qualitychess.co.uk/wp-content/uploads/2024/02/ChessPraxis-excerpt.pdf",
+      "https://www.newinchess.com/media/wysiwyg/product_pdf/9027.pdf",
+      "https://www.chesshistory.com/winter/extra/mysystem.html",
+      "https://en.chessbase.com/post/the-nimzowitsch-precepts-of-positional-che",
+      "https://www.jeremysilman.com/book-review/my-system/",
+      "https://www.chess.com/article/view/my-favorite-classic-games-part-11"
+    ]
+  },
+  {
     "id": "kt:reti-endgame-study",
     "title": "Réti endgame study",
     "aliases": [
