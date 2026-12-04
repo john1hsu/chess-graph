@@ -237,6 +237,33 @@
     ]
   },
   {
+    "id": "kt:alexey-troitzky",
+    "title": "Alexey Troitzky",
+    "aliases": [
+      "Alexey Troitsky",
+      "Alexei Troitzky",
+      "Aleksei Troitzky",
+      "Aleksej Troickij",
+      "A. A. Troitzky",
+      "A. A. Troitsky",
+      "Troitzki",
+      "Alexey Alexeyevich Troitzky"
+    ],
+    "type": "Person",
+    "domain": "variants-and-compositions",
+    "file": "articles/variants-and-compositions/alexey-troitzky.md",
+    "created": "2026-12-04",
+    "verified": "2026-12-04",
+    "volatile": false,
+    "status": "historical",
+    "source_urls": [
+      "https://en.chessbase.com/post/troitzky-in-memoriam",
+      "https://ruchess.ru/en/persons_of_day/alexey_troitsky/",
+      "https://en.chessbase.com/post/study-of-the-month-2018-01",
+      "https://catalogue.bnf.fr/ark:/12148/cb167366614"
+    ]
+  },
+  {
     "id": "kt:alfred-binet",
     "title": "Alfred Binet",
     "aliases": [

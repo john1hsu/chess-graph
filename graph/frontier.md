@@ -42,7 +42,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:abstract-strategy-game` | `kt:chess` |
 | `kt:adolf-albin` | `kt:albin-countergambit` |
 | `kt:akiba-rubinstein` | `kt:san-remo-1930` |
-| `kt:alexey-troitzky` | `kt:two-knights-versus-pawn` |
 | `kt:anand-versus-gelfand-moscow-2012-game-8` | `kt:domination` |
 | `kt:antonin-novotny` | `kt:novotny-theme` |
 | `kt:arpad-elo` | `kt:elo-rating-system` |

@@ -25578,6 +25578,80 @@
       ]
     },
     {
+      "@id": "kt:alexey-troitzky",
+      "@type": "kto:Person",
+      "skos:prefLabel": "Alexey Troitzky",
+      "skos:definition": "Russian endgame study composer (1866–1942), a forester by profession, regarded as one of the founders of the modern endgame study and known for his theory of two knights against pawn and the Troitzky line.",
+      "kto:domain": "variants-and-compositions",
+      "dcterms:created": "2026-12-04",
+      "kto:verified": "2026-12-04",
+      "kto:status": "historical",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Troitzky: In Memoriam",
+          "dcterms:publisher": "Nagesh Havanur, ChessBase News (2016-03-21)",
+          "schema:url": "https://en.chessbase.com/post/troitzky-in-memoriam",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Alexey Troitsky (Person of the day)",
+          "dcterms:publisher": "Russian Chess Federation",
+          "schema:url": "https://ruchess.ru/en/persons_of_day/alexey_troitsky/",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Study of the Month: January, 2018",
+          "dcterms:publisher": "Siegfried Hornecker, ChessBase News (2018-01-20)",
+          "schema:url": "https://en.chessbase.com/post/study-of-the-month-2018-01",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Troickij, Aleksej Alekseevič (1866-1942), notice de personne FRBNF16736661",
+          "dcterms:publisher": "Bibliothèque nationale de France, Catalogue général",
+          "schema:url": "https://catalogue.bnf.fr/ark:/12148/cb167366614",
+          "kto:sourceType": "archive"
+        }
+      ],
+      "kto:file": "articles/variants-and-compositions/alexey-troitzky.md",
+      "skos:altLabel": [
+        "Alexey Troitsky",
+        "Alexei Troitzky",
+        "Aleksei Troitzky",
+        "Aleksej Troickij",
+        "A. A. Troitzky",
+        "A. A. Troitsky",
+        "Troitzki",
+        "Alexey Alexeyevich Troitzky"
+      ],
+      "kto:fen": "2k5/1p5p/3p1P1P/4P3/r7/8/4K3/1N6 w - - 0 1",
+      "skos:broader": [
+        {
+          "@id": "kt:endgame-study"
+        },
+        {
+          "@id": "kt:chess-composition"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:two-knights-versus-pawn"
+        },
+        {
+          "@id": "kt:domination"
+        },
+        {
+          "@id": "kt:novotny-theme"
+        },
+        {
+          "@id": "kt:underpromotion"
+        },
+        {
+          "@id": "kt:stalemate"
+        }
+      ]
+    },
+    {
       "@id": "kt:allumwandlung",
       "@type": "kto:ProblemTheme",
       "skos:prefLabel": "Allumwandlung",
