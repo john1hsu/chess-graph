@@ -21222,6 +21222,108 @@
       ]
     },
     {
+      "@id": "kt:clearance",
+      "@type": "kto:TacticalMotif",
+      "skos:prefLabel": "Clearance",
+      "skos:definition": "A tactic in which a player moves one of their own pieces, usually with tempo and often as a sacrifice, off a square or line that it is blocking, so that another of their own pieces can use that square or line to deliver mate or win material.",
+      "kto:domain": "tactics",
+      "dcterms:created": "2026-12-05",
+      "kto:verified": "2026-12-05",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Winning Chess Tactics (sample: contents, introduction and Chapter 10, Clearance Sacrifice)",
+          "dcterms:publisher": "Yasser Seirawan (via New In Chess)",
+          "schema:url": "https://www.newinchess.com/media/wysiwyg/product_pdf/82202.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Attacking Manual 2 (excerpt: contents and Chapter 1)",
+          "dcterms:publisher": "Jacob Aagaard, Quality Chess",
+          "schema:url": "https://qualitychess.co.uk/wp-content/uploads/2024/02/attacking_manual_2.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Square and Line Clearance in chess problems",
+          "dcterms:publisher": "Satanick Mukhuty, ChessBase India",
+          "schema:url": "https://chessbase.in/news/square-and-line-clearances-in-chess-problems",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Clearance Tactics Trainer: Examples, Replays & Practice",
+          "dcterms:publisher": "Tryfon Gavriel, ChessWorld.net",
+          "schema:url": "https://www.chessworld.net/chess-clearance.asp",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Champion Tactics with GM Wolff - Clearance Sacrifice",
+          "dcterms:publisher": "Chess.com",
+          "schema:url": "https://www.chess.com/lessons/theme/clearance-sacrifice",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Line Clearing Tactics to Win!",
+          "dcterms:publisher": "ChessKid.com",
+          "schema:url": "https://www.chesskid.com/learn/articles/line-clearing-tactics-to-win",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/tactics/clearance.md",
+      "skos:altLabel": [
+        "Clearance sacrifice",
+        "Line clearance",
+        "Square clearance",
+        "Square vacation",
+        "Vacating a square",
+        "Clearing a line"
+      ],
+      "kto:fen": "2r2r1k/pp4R1/5P2/8/8/6Q1/PPPq4/1K6 w - - 0 1",
+      "skos:broader": [
+        {
+          "@id": "kt:chess-tactics"
+        },
+        {
+          "@id": "kt:sacrifice"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:decoy"
+        },
+        {
+          "@id": "kt:interference"
+        },
+        {
+          "@id": "kt:combination"
+        },
+        {
+          "@id": "kt:open-file"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:deflection"
+        },
+        {
+          "@id": "kt:discovered-attack"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:checkmate"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:bristol-theme"
+        },
+        {
+          "@id": "kt:chess-problems"
+        }
+      ]
+    },
+    {
       "@id": "kt:combination",
       "@type": "kto:Concept",
       "skos:prefLabel": "Combination",

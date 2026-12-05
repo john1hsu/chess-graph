@@ -58,6 +58,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:blackburnes-mate` | `kt:bodens-mate` |
 | `kt:board-representation` | `kt:bitboards` |
 | `kt:botvinnik-versus-tal-moscow-1960-game-6` | `kt:mikhail-tal` |
+| `kt:bristol-theme` | `kt:clearance` |
 | `kt:browne-versus-belle-1978` | `kt:queen-versus-rook` |
 | `kt:capablanca-versus-blanco-havana-1913` | `kt:tempo` |
 | `kt:capablanca-versus-tartakower-new-york-1924` | `kt:rook-on-the-seventh-rank` |

@@ -1795,6 +1795,33 @@
     ]
   },
   {
+    "id": "kt:clearance",
+    "title": "Clearance",
+    "aliases": [
+      "Clearance sacrifice",
+      "Line clearance",
+      "Square clearance",
+      "Square vacation",
+      "Vacating a square",
+      "Clearing a line"
+    ],
+    "type": "TacticalMotif",
+    "domain": "tactics",
+    "file": "articles/tactics/clearance.md",
+    "created": "2026-12-05",
+    "verified": "2026-12-05",
+    "volatile": false,
+    "status": "current",
+    "source_urls": [
+      "https://www.newinchess.com/media/wysiwyg/product_pdf/82202.pdf",
+      "https://qualitychess.co.uk/wp-content/uploads/2024/02/attacking_manual_2.pdf",
+      "https://chessbase.in/news/square-and-line-clearances-in-chess-problems",
+      "https://www.chessworld.net/chess-clearance.asp",
+      "https://www.chess.com/lessons/theme/clearance-sacrifice",
+      "https://www.chesskid.com/learn/articles/line-clearing-tactics-to-win"
+    ]
+  },
+  {
     "id": "kt:closed-games",
     "title": "Closed games",
     "aliases": [
