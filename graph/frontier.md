@@ -38,6 +38,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:samisch-variation` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:scout-algorithm` | `kt:principal-variation-search`, `kt:principal-variation-search` |
 | `kt:staunton-chess-set` | `kt:lewis-chessmen`, `kt:howard-staunton` |
+| `kt:william-chase` | `kt:chunking-theory`, `kt:epam` |
 | `kt:world-chess-hall-of-fame` | `kt:saint-louis-chess-club`, `kt:sam-loyd` |
 | `kt:abstract-strategy-game` | `kt:chess` |
 | `kt:adolf-albin` | `kt:albin-countergambit` |
@@ -87,13 +88,13 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:donald-beal` | `kt:null-move-pruning` |
 | `kt:dutch-system` | `kt:swiss-system` |
 | `kt:edgar-colle` | `kt:san-remo-1930` |
+| `kt:edward-feigenbaum` | `kt:epam` |
 | `kt:edward-lasker` | `kt:descriptive-notation` |
 | `kt:edwin-z-adams` | `kt:adams-versus-torre-new-orleans-1920` |
 | `kt:efim-bogoljubov` | `kt:san-remo-1930` |
 | `kt:englisch-versus-steinitz-london-1883` | `kt:bishop-pair` |
 | `kt:english-attack` | `kt:najdorf-variation` |
 | `kt:english-opening` | `kt:howard-staunton` |
-| `kt:epam` | `kt:chrest` |
 | `kt:european-chess-club-cup` | `kt:european-chess-union` |
 | `kt:european-individual-chess-championship` | `kt:european-chess-union` |
 | `kt:european-team-chess-championship` | `kt:european-chess-union` |
@@ -260,7 +261,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:walter-grimshaw` | `kt:grimshaw-theme` |
 | `kt:walter-kintsch` | `kt:long-term-working-memory` |
 | `kt:wesley-so` | `kt:sinquefield-cup` |
-| `kt:william-chase` | `kt:chunking-theory` |
 | `kt:william-davies-evans` | `kt:evans-gambit` |
 | `kt:winawer-variation` | `kt:french-defence` |
 | `kt:wolfgang-von-kempelen` | `kt:the-turk` |

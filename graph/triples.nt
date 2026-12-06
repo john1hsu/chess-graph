@@ -2910,6 +2910,38 @@
 <https://github.com/john1hsu/chess-graph/id/endgame-tablebases> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/endgame-tablebases> <https://github.com/john1hsu/chess-graph/ontology#usesTechnique> <https://github.com/john1hsu/chess-graph/id/retrograde-analysis> .
 <https://github.com/john1hsu/chess-graph/id/endgame-tablebases> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-10" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#CognitiveConcept> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2000/01/rdf-schema#label> "EPAM" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "EPAM discrimination net" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "EPAM model" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "EPAM theory" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "Elementary Perceiver and Memoriser" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "Elementary Perceiver and Memorizer" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#altLabel> "Elementary Perceiving and Memorizing Machine" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-expertise> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/cognitive-psychology-of-chess> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#definition> "A computer model of human perception, learning and memory, built by Edward Feigenbaum with Herbert Simon from the late 1950s, that stores knowledge in a discrimination net; through Simon and Gilmartin's MAPP program it became the first running simulation of chess memory and the ancestor of CHREST." .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#prefLabel> "EPAM" .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/chrest> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/chunking-theory> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/long-term-working-memory> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/template-theory> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/william-chase> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s1> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s2> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s3> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s4> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s5> .
+<https://github.com/john1hsu/chess-graph/id/epam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/epam/s6> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/edward-feigenbaum> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/herbert-simon> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#domain> "training-and-improvement" .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#enables> <https://github.com/john1hsu/chess-graph/id/chunking-theory> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#influencedBy> <https://github.com/john1hsu/chess-graph/id/allen-newell> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#leadsTo> <https://github.com/john1hsu/chess-graph/id/chrest> .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#status> "historical" .
+<https://github.com/john1hsu/chess-graph/id/epam> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-06" .
 <https://github.com/john1hsu/chess-graph/id/european-chess-union> <http://purl.org/dc/terms/created> "2026-11-15" .
 <https://github.com/john1hsu/chess-graph/id/european-chess-union> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Organization> .
 <https://github.com/john1hsu/chess-graph/id/european-chess-union> <http://www.w3.org/2000/01/rdf-schema#label> "European Chess Union" .
@@ -10041,6 +10073,36 @@
 <https://github.com/john1hsu/chess-graph/id/source/endgame-tablebases/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/endgame-tablebases/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/chess-graph/id/source/endgame-tablebases/s6> <https://schema.org/url> "https://research.swtch.com/chess" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s1> <http://purl.org/dc/terms/publisher> "Fernand Gobet, Brunel University Research Archive" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s1> <http://purl.org/dc/terms/title> "A computer model of chess memory (Proceedings of the 15th Annual Meeting of the Cognitive Science Society, 1993, 463-468)" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s1> <https://schema.org/url> "https://bura.brunel.ac.uk/bitstream/2438/2129/1/cogsci-1993.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s2> <http://purl.org/dc/terms/publisher> "Fernand Gobet, via CORE" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s2> <http://purl.org/dc/terms/title> "Memory for the Meaningless: How Chunks Help (Proceedings of the 20th Meeting of the Cognitive Science Society, 1998, 398-403)" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s2> <https://schema.org/url> "https://core.ac.uk/download/334683.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s3> <http://purl.org/dc/terms/publisher> "Edward A. Feigenbaum and Herbert A. Simon, RAND Corporation" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s3> <http://purl.org/dc/terms/title> "Generalization of an Elementary Perceiving and Memorizing Machine (RAND Paper P-2555, 1962)" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s3> <https://schema.org/url> "https://www.rand.org/pubs/papers/P2555.html" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s4> <http://purl.org/dc/terms/publisher> "Herbert Simon and Kevin Gilmartin, Edward A. Feigenbaum papers, Stanford University Libraries Special Collections" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s4> <http://purl.org/dc/terms/title> "A Simulation of Memory for Chess Positions (working paper, 1972)" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s4> <https://schema.org/url> "https://purl.stanford.edu/qh968xx1510" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s5> <http://purl.org/dc/terms/publisher> "Jeremy Norman, HistoryofInformation.com" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s5> <http://purl.org/dc/terms/title> "Edward Feigenbaum Programs One of the First Computer Models of How People Learn" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s5> <https://schema.org/url> "https://www.historyofinformation.com/detail.php?id=3869" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s6> <http://purl.org/dc/terms/publisher> "Chess Programming Wiki" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s6> <http://purl.org/dc/terms/title> "EPAM" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/chess-graph/id/source/epam/s6> <https://schema.org/url> "https://www.chessprogramming.org/EPAM" .
 <https://github.com/john1hsu/chess-graph/id/source/european-chess-union/s1> <http://purl.org/dc/terms/publisher> "European Chess Union (europechess.org)" .
 <https://github.com/john1hsu/chess-graph/id/source/european-chess-union/s1> <http://purl.org/dc/terms/title> "Celebrating 40 Years of Excellence: The Founding of the European Chess Union" .
 <https://github.com/john1hsu/chess-graph/id/source/european-chess-union/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

@@ -2590,6 +2590,33 @@
     ]
   },
   {
+    "id": "kt:epam",
+    "title": "EPAM",
+    "aliases": [
+      "Elementary Perceiver and Memorizer",
+      "Elementary Perceiver and Memoriser",
+      "Elementary Perceiving and Memorizing Machine",
+      "EPAM model",
+      "EPAM theory",
+      "EPAM discrimination net"
+    ],
+    "type": "CognitiveConcept",
+    "domain": "training-and-improvement",
+    "file": "articles/training-and-improvement/epam.md",
+    "created": "2026-12-06",
+    "verified": "2026-12-06",
+    "volatile": false,
+    "status": "historical",
+    "source_urls": [
+      "https://bura.brunel.ac.uk/bitstream/2438/2129/1/cogsci-1993.pdf",
+      "https://core.ac.uk/download/334683.pdf",
+      "https://www.rand.org/pubs/papers/P2555.html",
+      "https://purl.stanford.edu/qh968xx1510",
+      "https://www.historyofinformation.com/detail.php?id=3869",
+      "https://www.chessprogramming.org/EPAM"
+    ]
+  },
+  {
     "id": "kt:european-chess-union",
     "title": "European Chess Union",
     "aliases": [
