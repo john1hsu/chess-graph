@@ -3476,6 +3476,32 @@
     ]
   },
   {
+    "id": "kt:history-heuristic",
+    "title": "History heuristic",
+    "aliases": [
+      "History table",
+      "History heuristic table",
+      "History move ordering",
+      "Schaeffer's history heuristic"
+    ],
+    "type": "Technique",
+    "domain": "computer-chess",
+    "file": "articles/computer-chess/history-heuristic.md",
+    "created": "2026-12-07",
+    "verified": "2026-12-07",
+    "volatile": false,
+    "status": "current",
+    "source_urls": [
+      "https://webdocs.cs.ualberta.ca/~jonathan/PREVIOUS/Papers/ai.1983.html",
+      "https://webdocs.cs.ualberta.ca/~tony/RecentPapers/encyc.mac-1991.pdf",
+      "https://webdocs.cs.ualberta.ca/~tony/TechnicalReports/TR87-6.pdf",
+      "https://cdn.aaai.org/Workshops/1997/WS-97-04/WS97-04-006.pdf",
+      "https://arxiv.org/pdf/2403.13705",
+      "https://research.tilburguniversity.edu/en/publications/the-relative-history-heuristic/",
+      "https://www.chessprogramming.org/Butterfly_Heuristic"
+    ]
+  },
+  {
     "id": "kt:history-of-chess",
     "title": "History of chess",
     "aliases": [

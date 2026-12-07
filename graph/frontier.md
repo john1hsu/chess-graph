@@ -7,6 +7,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:world-chess-champion` | `kt:world-chess-championship`, `kt:alexander-alekhine`, `kt:anatoly-karpov`, `kt:bobby-fischer`, `kt:boris-spassky`, `kt:emanuel-lasker`, `kt:garry-kasparov`, `kt:gukesh-dommaraju`, `kt:jose-raul-capablanca`, `kt:magnus-carlsen`, `kt:mikhail-botvinnik`, `kt:mikhail-tal`, `kt:tigran-petrosian`, `kt:viswanathan-anand`, `kt:vladimir-kramnik`, `kt:wilhelm-steinitz` |
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
 | `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
+| `kt:killer-heuristic` | `kt:history-heuristic`, `kt:history-heuristic`, `kt:move-ordering` |
 | `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
 | `kt:richard-reti` | `kt:hypermodernism`, `kt:reti-endgame-study`, `kt:reti-endgame-study` |
 | `kt:albert-zobrist` | `kt:zobrist-hashing`, `kt:zobrist-hashing` |
@@ -61,6 +62,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:botvinnik-versus-tal-moscow-1960-game-6` | `kt:mikhail-tal` |
 | `kt:bristol-theme` | `kt:clearance` |
 | `kt:browne-versus-belle-1978` | `kt:queen-versus-rook` |
+| `kt:butterfly-heuristic` | `kt:history-heuristic` |
 | `kt:capablanca-versus-blanco-havana-1913` | `kt:tempo` |
 | `kt:capablanca-versus-tartakower-new-york-1924` | `kt:rook-on-the-seventh-rank` |
 | `kt:carlos-torre` | `kt:adams-versus-torre-new-orleans-1920` |
@@ -128,7 +130,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hanham-variation` | `kt:philidor-defence` |
 | `kt:hans-berliner` | `kt:horizon-effect` |
 | `kt:harry-nelson-pillsbury` | `kt:hastings-1895` |
-| `kt:history-heuristic` | `kt:move-ordering` |
 | `kt:hnefatafl` | `kt:lewis-chessmen` |
 | `kt:horatio-caro` | `kt:caro-kann-defence` |
 | `kt:ian-nepomniachtchi` | `kt:world-blitz-championship` |
@@ -141,13 +142,13 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:john-mccarthy` | `kt:alpha-beta-pruning` |
 | `kt:john-stanback` | `kt:extended-position-description` |
 | `kt:john-von-neumann` | `kt:minimax` |
+| `kt:jonathan-schaeffer` | `kt:history-heuristic` |
 | `kt:josef-vancura` | `kt:vancura-position` |
 | `kt:joseph-ney-babson` | `kt:babson-task` |
 | `kt:julius-muller` | `kt:swiss-system` |
 | `kt:kaissa` | `kt:bitboards` |
 | `kt:kasparov-versus-anand-riga-1995` | `kt:evans-gambit` |
 | `kt:kasparov-versus-topalov-wijk-aan-zee-1999` | `kt:garry-kasparov` |
-| `kt:killer-heuristic` | `kt:move-ordering` |
 | `kt:king-activity` | `kt:king-safety` |
 | `kt:knockout-tournament` | `kt:round-robin` |
 | `kt:kramnik-versus-anand-bonn-2008-game-3` | `kt:viswanathan-anand` |
@@ -210,6 +211,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:queens-indian-defence` | `kt:saemisch-nimzowitsch-copenhagen-1923` |
 | `kt:reflexmate` | `kt:selfmate` |
 | `kt:reinforcement-learning` | `kt:alphazero` |
+| `kt:relative-history-heuristic` | `kt:history-heuristic` |
 | `kt:remi-coulom` | `kt:monte-carlo-tree-search` |
 | `kt:reti-opening` | `kt:hypermodernism` |
 | `kt:reti-versus-bogoljubow-new-york-1924` | `kt:hypermodernism` |

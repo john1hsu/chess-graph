@@ -3911,6 +3911,36 @@
 <https://github.com/john1hsu/chess-graph/id/herbert-simon> <https://github.com/john1hsu/chess-graph/ontology#influencedBy> <https://github.com/john1hsu/chess-graph/id/claude-shannon> .
 <https://github.com/john1hsu/chess-graph/id/herbert-simon> <https://github.com/john1hsu/chess-graph/ontology#status> "historical" .
 <https://github.com/john1hsu/chess-graph/id/herbert-simon> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-11" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Technique> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2000/01/rdf-schema#label> "History heuristic" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "History heuristic table" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "History move ordering" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "History table" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#altLabel> "Schaeffer's history heuristic" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/move-ordering> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#definition> "A dynamic move-ordering technique introduced by Jonathan Schaeffer in 1983 that keeps a table of how often each move, identified by its from- and to-squares, has been best or caused a cutoff anywhere in the search tree, and searches moves with higher scores first." .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#prefLabel> "History heuristic" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/alpha-beta-pruning> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/iterative-deepening> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/killer-heuristic> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/transposition-table> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#contrastsWith> <https://github.com/john1hsu/chess-graph/id/butterfly-heuristic> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/jonathan-schaeffer> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#domain> "computer-chess" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#fen> "6k1/5ppp/8/8/8/8/r4PPP/4R1K1 b - - 0 1" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#influencedBy> <https://github.com/john1hsu/chess-graph/id/killer-heuristic> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#leadsTo> <https://github.com/john1hsu/chess-graph/id/relative-history-heuristic> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#partOf> <https://github.com/john1hsu/chess-graph/id/move-ordering> .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/history-heuristic> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-07" .
 <https://github.com/john1hsu/chess-graph/id/history-of-chess> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/chess-graph/id/history-of-chess> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Concept> .
 <https://github.com/john1hsu/chess-graph/id/history-of-chess> <http://www.w3.org/2000/01/rdf-schema#label> "History of chess" .
@@ -11143,6 +11173,41 @@
 <https://github.com/john1hsu/chess-graph/id/source/herbert-simon/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/herbert-simon/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
 <https://github.com/john1hsu/chess-graph/id/source/herbert-simon/s7> <https://schema.org/url> "https://quoteinvestigator.com/2024/04/18/ai-prediction/" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> <http://purl.org/dc/terms/publisher> "Jonathan Schaeffer, University of Alberta" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> <http://purl.org/dc/terms/title> "AI Publications 1983 (publication list)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s1> <https://schema.org/url> "https://webdocs.cs.ualberta.ca/~jonathan/PREVIOUS/Papers/ai.1983.html" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> <http://purl.org/dc/terms/publisher> "T. A. Marsland, University of Alberta" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> <http://purl.org/dc/terms/title> "Computer Chess and Search (for the Encyclopedia of Artificial Intelligence, 2nd ed.; report dated 1991)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s2> <https://schema.org/url> "https://webdocs.cs.ualberta.ca/~tony/RecentPapers/encyc.mac-1991.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> <http://purl.org/dc/terms/publisher> "T. A. Marsland, University of Alberta Computing Science" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> <http://purl.org/dc/terms/title> "Searching for Chess (draft, July 1987)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s3> <https://schema.org/url> "https://webdocs.cs.ualberta.ca/~tony/TechnicalReports/TR87-6.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> <http://purl.org/dc/terms/publisher> "T. A. Marsland, AAAI" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> <http://purl.org/dc/terms/title> "The Anatomy of Chess Programs (AAAI Technical Report WS-97-04)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s4> <https://schema.org/url> "https://cdn.aaai.org/Workshops/1997/WS-97-04/WS97-04-006.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> <http://purl.org/dc/terms/publisher> "Aske Plaat, via arXiv" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> <http://purl.org/dc/terms/title> "Research Re: Search & Re-Search (PhD thesis, 1996; arXiv 2403.13705)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s5> <https://schema.org/url> "https://arxiv.org/pdf/2403.13705" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> <http://purl.org/dc/terms/publisher> "M. H. M. Winands, E. C. D. van der Werf, H. J. van den Herik and J. W. H. M. Uiterwijk; Tilburg University research portal" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> <http://purl.org/dc/terms/title> "The relative history heuristic (Computers and Games 2004, LNCS 3846)" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s6> <https://schema.org/url> "https://research.tilburguniversity.edu/en/publications/the-relative-history-heuristic/" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> <http://purl.org/dc/terms/publisher> "Chess Programming Wiki" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> <http://purl.org/dc/terms/title> "Butterfly Heuristic" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/chess-graph/id/source/history-heuristic/s7> <https://schema.org/url> "https://www.chessprogramming.org/Butterfly_Heuristic" .
 <https://github.com/john1hsu/chess-graph/id/source/history-of-chess/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
 <https://github.com/john1hsu/chess-graph/id/source/history-of-chess/s1> <http://purl.org/dc/terms/title> "Chess: History" .
 <https://github.com/john1hsu/chess-graph/id/source/history-of-chess/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

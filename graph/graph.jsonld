@@ -736,6 +736,113 @@
       ]
     },
     {
+      "@id": "kt:history-heuristic",
+      "@type": "kto:Technique",
+      "skos:prefLabel": "History heuristic",
+      "skos:definition": "A dynamic move-ordering technique introduced by Jonathan Schaeffer in 1983 that keeps a table of how often each move, identified by its from- and to-squares, has been best or caused a cutoff anywhere in the search tree, and searches moves with higher scores first.",
+      "kto:domain": "computer-chess",
+      "dcterms:created": "2026-12-07",
+      "kto:verified": "2026-12-07",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "AI Publications 1983 (publication list)",
+          "dcterms:publisher": "Jonathan Schaeffer, University of Alberta",
+          "schema:url": "https://webdocs.cs.ualberta.ca/~jonathan/PREVIOUS/Papers/ai.1983.html",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Computer Chess and Search (for the Encyclopedia of Artificial Intelligence, 2nd ed.; report dated 1991)",
+          "dcterms:publisher": "T. A. Marsland, University of Alberta",
+          "schema:url": "https://webdocs.cs.ualberta.ca/~tony/RecentPapers/encyc.mac-1991.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Searching for Chess (draft, July 1987)",
+          "dcterms:publisher": "T. A. Marsland, University of Alberta Computing Science",
+          "schema:url": "https://webdocs.cs.ualberta.ca/~tony/TechnicalReports/TR87-6.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The Anatomy of Chess Programs (AAAI Technical Report WS-97-04)",
+          "dcterms:publisher": "T. A. Marsland, AAAI",
+          "schema:url": "https://cdn.aaai.org/Workshops/1997/WS-97-04/WS97-04-006.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Research Re: Search & Re-Search (PhD thesis, 1996; arXiv 2403.13705)",
+          "dcterms:publisher": "Aske Plaat, via arXiv",
+          "schema:url": "https://arxiv.org/pdf/2403.13705",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The relative history heuristic (Computers and Games 2004, LNCS 3846)",
+          "dcterms:publisher": "M. H. M. Winands, E. C. D. van der Werf, H. J. van den Herik and J. W. H. M. Uiterwijk; Tilburg University research portal",
+          "schema:url": "https://research.tilburguniversity.edu/en/publications/the-relative-history-heuristic/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Butterfly Heuristic",
+          "dcterms:publisher": "Chess Programming Wiki",
+          "schema:url": "https://www.chessprogramming.org/Butterfly_Heuristic",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/computer-chess/history-heuristic.md",
+      "skos:altLabel": [
+        "History table",
+        "History heuristic table",
+        "History move ordering",
+        "Schaeffer's history heuristic"
+      ],
+      "kto:fen": "6k1/5ppp/8/8/8/8/r4PPP/4R1K1 b - - 0 1",
+      "skos:broader": [
+        {
+          "@id": "kt:move-ordering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:alpha-beta-pruning"
+        },
+        {
+          "@id": "kt:iterative-deepening"
+        },
+        {
+          "@id": "kt:transposition-table"
+        },
+        {
+          "@id": "kt:killer-heuristic"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:move-ordering"
+        }
+      ],
+      "kto:developedBy": [
+        {
+          "@id": "kt:jonathan-schaeffer"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:killer-heuristic"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:butterfly-heuristic"
+        }
+      ],
+      "kto:leadsTo": [
+        {
+          "@id": "kt:relative-history-heuristic"
+        }
+      ]
+    },
+    {
       "@id": "kt:horizon-effect",
       "@type": "kto:Concept",
       "skos:prefLabel": "Horizon effect",
