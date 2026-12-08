@@ -2796,6 +2796,34 @@
     ]
   },
   {
+    "id": "kt:fabiano-caruana",
+    "title": "Fabiano Caruana",
+    "aliases": [
+      "Caruana",
+      "Fabi Caruana"
+    ],
+    "type": "Player",
+    "domain": "players",
+    "file": "articles/players/fabiano-caruana.md",
+    "created": "2026-12-08",
+    "verified": "2026-12-08",
+    "volatile": true,
+    "status": "current",
+    "source_urls": [
+      "https://fide.com/news/447",
+      "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html",
+      "https://old.fide.com/component/content/article/1-fide-news/11286-magnus-carlsen-wins-the-tiebreak-and-holds-the-title-of-the-world-champion.html",
+      "https://www.fide.com/2025-u-s-championship-fabiano-caruana-and-carissa-yip-defend-titles/",
+      "https://www.fide.com/2026-u-s-championship-wesley-so-and-rachael-li-claim-titles/",
+      "https://www.fide.com/fide-december-2026-rating-list-published/",
+      "https://en.chessbase.com/post/fide-ratings-december-2026",
+      "https://en.chessbase.com/post/candidates-tournament-2026-o-14",
+      "https://theweekinchess.com/twic-news-feed/fabiano-caruana-wins-his-fifth-us-title",
+      "https://theweekinchess.com/assets/files/pgn/sinqcup14_3.pgn",
+      "https://www.chess.com/news/view/caruana-has-max-lead-after-sinquefield-rd-3-2919"
+    ]
+  },
+  {
     "id": "kt:fair-play-regulations",
     "title": "Fair play regulations",
     "aliases": [

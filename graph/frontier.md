@@ -6,7 +6,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 |---|---|
 | `kt:world-chess-champion` | `kt:world-chess-championship`, `kt:alexander-alekhine`, `kt:anatoly-karpov`, `kt:bobby-fischer`, `kt:boris-spassky`, `kt:emanuel-lasker`, `kt:garry-kasparov`, `kt:gukesh-dommaraju`, `kt:jose-raul-capablanca`, `kt:magnus-carlsen`, `kt:mikhail-botvinnik`, `kt:mikhail-tal`, `kt:tigran-petrosian`, `kt:viswanathan-anand`, `kt:vladimir-kramnik`, `kt:wilhelm-steinitz` |
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
-| `kt:fabiano-caruana` | `kt:grand-chess-tour`, `kt:norway-chess`, `kt:sinquefield-cup` |
+| `kt:hikaru-nakamura` | `kt:norway-chess`, `kt:kings-indian-defence`, `kt:fabiano-caruana` |
 | `kt:killer-heuristic` | `kt:history-heuristic`, `kt:history-heuristic`, `kt:move-ordering` |
 | `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
 | `kt:richard-reti` | `kt:hypermodernism`, `kt:reti-endgame-study`, `kt:reti-endgame-study` |
@@ -17,7 +17,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:counting-in-pawn-races` | `kt:queen-versus-pawn`, `kt:rule-of-the-square` |
 | `kt:deep-blue` | `kt:singular-extensions`, `kt:deep-blue-versus-kasparov` |
 | `kt:four-pawns-attack` | `kt:alekhines-defence`, `kt:kings-indian-defence` |
-| `kt:hikaru-nakamura` | `kt:norway-chess`, `kt:kings-indian-defence` |
 | `kt:hou-yifan` | `kt:womens-world-chess-championship`, `kt:ju-wenjun` |
 | `kt:indian-defences` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:karpov-versus-unzicker-nice-1974` | `kt:prophylaxis`, `kt:anatoly-karpov` |
@@ -68,6 +67,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:carlos-torre` | `kt:adams-versus-torre-new-orleans-1920` |
 | `kt:carlsbad-1923` | `kt:carlsbad-structure` |
 | `kt:carlsbad-1929` | `kt:aron-nimzowitsch` |
+| `kt:carlsen-versus-caruana-saint-louis-2014` | `kt:fabiano-caruana` |
 | `kt:carlsen-versus-rapport-wijk-aan-zee-2019` | `kt:initiative` |
 | `kt:catalan-opening` | `kt:closed-games` |
 | `kt:charles-babbage` | `kt:the-turk` |

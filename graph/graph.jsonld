@@ -16417,6 +16417,136 @@
       ]
     },
     {
+      "@id": "kt:fabiano-caruana",
+      "@type": "kto:Player",
+      "skos:prefLabel": "Fabiano Caruana",
+      "skos:definition": "American grandmaster (born 1992), formerly representing Italy, who won the 2014 Sinquefield Cup with a record seven straight wins, the 2018 Candidates Tournament and five U.S. championships, and who drew all twelve classical games of the 2018 world title match before losing the rapid tiebreak to Magnus Carlsen; as of December 2026 he is joint second on the FIDE rating list.",
+      "kto:domain": "players",
+      "dcterms:created": "2026-12-08",
+      "kto:verified": "2026-12-08",
+      "kto:status": "current",
+      "kto:volatile": true,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Introducing Candidates: Fabiano Caruana",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://fide.com/news/447",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "Undefeated Caruana Wins 2014 Sinquefield Cup (Brian Jerauld)",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "Magnus Carlsen wins tiebreak and holds the title of the World Champion",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://old.fide.com/component/content/article/1-fide-news/11286-magnus-carlsen-wins-the-tiebreak-and-holds-the-title-of-the-world-champion.html",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "2025 U.S. Championships: Fabiano Caruana and Carissa Yip defend titles",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://www.fide.com/2025-u-s-championship-fabiano-caruana-and-carissa-yip-defend-titles/",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "2026 U.S. Championship: Wesley So and Rachael Li claim titles",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://www.fide.com/2026-u-s-championship-wesley-so-and-rachael-li-claim-titles/",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "FIDE December 2026 rating list published",
+          "dcterms:publisher": "FIDE",
+          "schema:url": "https://www.fide.com/fide-december-2026-rating-list-published/",
+          "kto:sourceType": "governing-body"
+        },
+        {
+          "dcterms:title": "FIDE ratings - December 2026 (André Schulz)",
+          "dcterms:publisher": "ChessBase",
+          "schema:url": "https://en.chessbase.com/post/fide-ratings-december-2026",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Candidates R14: Sindarov achieves record-breaking score, Giri and Caruana grab wins (Carlos Alberto Colodro)",
+          "dcterms:publisher": "ChessBase",
+          "schema:url": "https://en.chessbase.com/post/candidates-tournament-2026-o-14",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Fabiano Caruana wins his fifth US title (Mark Crowther)",
+          "dcterms:publisher": "The Week in Chess",
+          "schema:url": "https://theweekinchess.com/twic-news-feed/fabiano-caruana-wins-his-fifth-us-title",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "2nd Sinquefield Cup 2014, round 3 (PGN file)",
+          "dcterms:publisher": "The Week in Chess",
+          "schema:url": "https://theweekinchess.com/assets/files/pgn/sinqcup14_3.pgn",
+          "kto:sourceType": "database"
+        },
+        {
+          "dcterms:title": "Caruana Beats Carlsen, Leads Sinquefield After Rd. 3 (Mike Klein)",
+          "dcterms:publisher": "Chess.com",
+          "schema:url": "https://www.chess.com/news/view/caruana-has-max-lead-after-sinquefield-rd-3-2919",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/players/fabiano-caruana.md",
+      "skos:altLabel": [
+        "Caruana",
+        "Fabi Caruana"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:world-chess-championship"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:magnus-carlsen"
+        },
+        {
+          "@id": "kt:sinquefield-cup"
+        },
+        {
+          "@id": "kt:us-chess-championship"
+        },
+        {
+          "@id": "kt:javokhir-sindarov"
+        },
+        {
+          "@id": "kt:hikaru-nakamura"
+        },
+        {
+          "@id": "kt:tata-steel-chess-tournament"
+        }
+      ],
+      "kto:holdsTitle": [
+        {
+          "@id": "kt:grandmaster-title"
+        }
+      ],
+      "kto:playedIn": [
+        {
+          "@id": "kt:candidates-tournament"
+        },
+        {
+          "@id": "kt:chess-olympiad"
+        },
+        {
+          "@id": "kt:sinquefield-cup"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:carlsen-versus-caruana-saint-louis-2014"
+        }
+      ]
+    },
+    {
       "@id": "kt:francois-andre-danican-philidor",
       "@type": "kto:Player",
       "skos:prefLabel": "François-André Danican Philidor",

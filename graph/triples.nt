@@ -3138,6 +3138,39 @@
 <https://github.com/john1hsu/chess-graph/id/extended-position-description> <https://github.com/john1hsu/chess-graph/ontology#partOf> <https://github.com/john1hsu/chess-graph/id/portable-game-notation> .
 <https://github.com/john1hsu/chess-graph/id/extended-position-description> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/extended-position-description> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-18" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Player> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2000/01/rdf-schema#label> "Fabiano Caruana" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#altLabel> "Caruana" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#altLabel> "Fabi Caruana" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/world-chess-championship> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#definition> "American grandmaster (born 1992), formerly representing Italy, who won the 2014 Sinquefield Cup with a record seven straight wins, the 2018 Candidates Tournament and five U.S. championships, and who drew all twelve classical games of the 2018 world title match before losing the rapid tiebreak to Magnus Carlsen; as of December 2026 he is joint second on the FIDE rating list." .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fabiano Caruana" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/hikaru-nakamura> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/javokhir-sindarov> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/magnus-carlsen> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/sinquefield-cup> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/tata-steel-chess-tournament> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/us-chess-championship> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#domain> "players" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#exemplifiedBy> <https://github.com/john1hsu/chess-graph/id/carlsen-versus-caruana-saint-louis-2014> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#holdsTitle> <https://github.com/john1hsu/chess-graph/id/grandmaster-title> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#playedIn> <https://github.com/john1hsu/chess-graph/id/candidates-tournament> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#playedIn> <https://github.com/john1hsu/chess-graph/id/chess-olympiad> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#playedIn> <https://github.com/john1hsu/chess-graph/id/sinquefield-cup> .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/fabiano-caruana> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-08" .
 <https://github.com/john1hsu/chess-graph/id/fair-play-regulations> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/chess-graph/id/fair-play-regulations> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Rule> .
 <https://github.com/john1hsu/chess-graph/id/fair-play-regulations> <http://www.w3.org/2000/01/rdf-schema#label> "Fair play regulations" .
@@ -10353,6 +10386,61 @@
 <https://github.com/john1hsu/chess-graph/id/source/extended-position-description/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/extended-position-description/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/chess-graph/id/source/extended-position-description/s6> <https://schema.org/url> "https://chessdb.sourceforge.net/tutorial/help/EPD.html" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> <http://purl.org/dc/terms/publisher> "The Week in Chess" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> <http://purl.org/dc/terms/title> "2nd Sinquefield Cup 2014, round 3 (PGN file)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "database" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s10> <https://schema.org/url> "https://theweekinchess.com/assets/files/pgn/sinqcup14_3.pgn" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> <http://purl.org/dc/terms/publisher> "Chess.com" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> <http://purl.org/dc/terms/title> "Caruana Beats Carlsen, Leads Sinquefield After Rd. 3 (Mike Klein)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s11> <https://schema.org/url> "https://www.chess.com/news/view/caruana-has-max-lead-after-sinquefield-rd-3-2919" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> <http://purl.org/dc/terms/title> "Introducing Candidates: Fabiano Caruana" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s1> <https://schema.org/url> "https://fide.com/news/447" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> <http://purl.org/dc/terms/title> "Undefeated Caruana Wins 2014 Sinquefield Cup (Brian Jerauld)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s2> <https://schema.org/url> "https://old.fide.com/component/content/article/4-tournaments/8259-undefeated-caruana-wins-2014-sinquefield-cup.html" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> <http://purl.org/dc/terms/title> "Magnus Carlsen wins tiebreak and holds the title of the World Champion" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s3> <https://schema.org/url> "https://old.fide.com/component/content/article/1-fide-news/11286-magnus-carlsen-wins-the-tiebreak-and-holds-the-title-of-the-world-champion.html" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> <http://purl.org/dc/terms/title> "2025 U.S. Championships: Fabiano Caruana and Carissa Yip defend titles" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s4> <https://schema.org/url> "https://www.fide.com/2025-u-s-championship-fabiano-caruana-and-carissa-yip-defend-titles/" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> <http://purl.org/dc/terms/title> "2026 U.S. Championship: Wesley So and Rachael Li claim titles" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s5> <https://schema.org/url> "https://www.fide.com/2026-u-s-championship-wesley-so-and-rachael-li-claim-titles/" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> <http://purl.org/dc/terms/publisher> "FIDE" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> <http://purl.org/dc/terms/title> "FIDE December 2026 rating list published" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s6> <https://schema.org/url> "https://www.fide.com/fide-december-2026-rating-list-published/" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> <http://purl.org/dc/terms/publisher> "ChessBase" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> <http://purl.org/dc/terms/title> "FIDE ratings - December 2026 (André Schulz)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s7> <https://schema.org/url> "https://en.chessbase.com/post/fide-ratings-december-2026" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> <http://purl.org/dc/terms/publisher> "ChessBase" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> <http://purl.org/dc/terms/title> "Candidates R14: Sindarov achieves record-breaking score, Giri and Caruana grab wins (Carlos Alberto Colodro)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s8> <https://schema.org/url> "https://en.chessbase.com/post/candidates-tournament-2026-o-14" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> <http://purl.org/dc/terms/publisher> "The Week in Chess" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> <http://purl.org/dc/terms/title> "Fabiano Caruana wins his fifth US title (Mark Crowther)" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/fabiano-caruana/s9> <https://schema.org/url> "https://theweekinchess.com/twic-news-feed/fabiano-caruana-wins-his-fifth-us-title" .
 <https://github.com/john1hsu/chess-graph/id/source/fair-play-regulations/s1> <http://purl.org/dc/terms/publisher> "FIDE Handbook" .
 <https://github.com/john1hsu/chess-graph/id/source/fair-play-regulations/s1> <http://purl.org/dc/terms/title> "Fair Play Regulations (approved 10 November 2024, applied from 18 November 2024)" .
 <https://github.com/john1hsu/chess-graph/id/source/fair-play-regulations/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
