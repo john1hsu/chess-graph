@@ -4161,6 +4161,32 @@
     ]
   },
   {
+    "id": "kt:knight-versus-pawn",
+    "title": "Knight versus pawn",
+    "aliases": [
+      "Knight against pawn",
+      "Knight vs pawn",
+      "Knight vs. pawn",
+      "Knight versus one pawn",
+      "Knight against a lone pawn",
+      "Knight vs. one pawn"
+    ],
+    "type": "EndgameType",
+    "domain": "endgames",
+    "file": "articles/endgames/knight-versus-pawn.md",
+    "created": "2026-12-09",
+    "verified": "2026-12-09",
+    "volatile": false,
+    "status": "current",
+    "source_urls": [
+      "https://www.newinchess.com/media/wysiwyg/product_pdf/9076.pdf",
+      "https://www.newinchess.com/media/wysiwyg/product_pdf/2703.pdf",
+      "https://www.debestezet.nl/catalog/images/PDF/Knight%20Endgames.pdf",
+      "https://www.chess.com/article/view/pandolfinis-puzzler-59-a-knight-can-stop-a-pawn",
+      "https://www.charlottechesscenter.org/post/knight-vs-pawn"
+    ]
+  },
+  {
     "id": "kt:kriegspiel",
     "title": "Kriegspiel",
     "aliases": [

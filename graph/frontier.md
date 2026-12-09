@@ -20,7 +20,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hou-yifan` | `kt:womens-world-chess-championship`, `kt:ju-wenjun` |
 | `kt:indian-defences` | `kt:kings-indian-defence`, `kt:nimzo-indian-defence` |
 | `kt:karpov-versus-unzicker-nice-1974` | `kt:prophylaxis`, `kt:anatoly-karpov` |
-| `kt:knight-versus-pawn` | `kt:queen-versus-pawn`, `kt:two-knights-versus-pawn` |
 | `kt:levon-aronian` | `kt:fide-world-cup`, `kt:sinquefield-cup` |
 | `kt:lionel-kieseritzky` | `kt:immortal-game`, `kt:london-1851` |
 | `kt:luis-ramirez-de-lucena` | `kt:lucena-position`, `kt:smothered-mate` |

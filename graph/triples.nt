@@ -4684,6 +4684,35 @@
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <https://github.com/john1hsu/chess-graph/ontology#usesTechnique> <https://github.com/john1hsu/chess-graph/id/domination> .
 <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-17" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#EndgameType> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2000/01/rdf-schema#label> "Knight versus pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight against a lone pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight against pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight versus one pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight vs pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight vs. one pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#altLabel> "Knight vs. pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-endgame> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#definition> "The endgame of king and knight against king and a single pawn. A lone knight can usually stop the pawn if it reaches a square on the pawn's path or has a forking check ready for the new queen, but a rook's pawn near the corner is its hardest opponent; the knight's side almost never wins, except by a rare mate when the defending king is shut in front of its own rook's pawn." .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#prefLabel> "Knight versus pawn" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/knight-versus-bishop> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/passed-pawn> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/queen-versus-pawn> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/rook-versus-pawn> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/stalemate> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/two-knights-versus-pawn> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#domain> "endgames" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#fen> "8/8/8/8/8/8/p1K5/k1N5 w - - 0 1" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#usesTechnique> <https://github.com/john1hsu/chess-graph/id/domination> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#usesTechnique> <https://github.com/john1hsu/chess-graph/id/fork> .
+<https://github.com/john1hsu/chess-graph/id/knight-versus-pawn> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-09" .
 <https://github.com/john1hsu/chess-graph/id/kriegspiel> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/chess-graph/id/kriegspiel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Variant> .
 <https://github.com/john1hsu/chess-graph/id/kriegspiel> <http://www.w3.org/2000/01/rdf-schema#label> "Kriegspiel" .
@@ -12041,6 +12070,31 @@
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
 <https://github.com/john1hsu/chess-graph/id/source/knight-versus-bishop/s5> <https://schema.org/url> "https://en.chessbase.com/post/the-fischer-ending" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> <http://purl.org/dc/terms/publisher> "Jesús de la Villa, New In Chess (2019)" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> <http://purl.org/dc/terms/title> "The 100 Endgames You Must Know Workbook (excerpt: contents and solutions to chapter 2, Knight vs. pawn)" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s1> <https://schema.org/url> "https://www.newinchess.com/media/wysiwyg/product_pdf/9076.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> <http://purl.org/dc/terms/publisher> "Mark Dvoretsky, Russell Enterprises (2014); excerpt hosted by New In Chess" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> <http://purl.org/dc/terms/title> "Dvoretsky's Endgame Manual, fourth edition (excerpt: contents and chapter 3)" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s2> <https://schema.org/url> "https://www.newinchess.com/media/wysiwyg/product_pdf/2703.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> <http://purl.org/dc/terms/publisher> "Vlado Kovačević, Chess Fortress (2024); excerpt hosted by De Beste Zet" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> <http://purl.org/dc/terms/title> "Knight Endgames (excerpt: contents and sample pages)" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "book" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s3> <https://schema.org/url> "https://www.debestezet.nl/catalog/images/PDF/Knight%20Endgames.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> <http://purl.org/dc/terms/publisher> "Chess.com" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> <http://purl.org/dc/terms/title> "Pandolfini's Puzzler #59: A Knight Can Stop a Pawn" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s4> <https://schema.org/url> "https://www.chess.com/article/view/pandolfinis-puzzler-59-a-knight-can-stop-a-pawn" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> <http://purl.org/dc/terms/publisher> "Charlotte Chess Center" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> <http://purl.org/dc/terms/title> "Knight vs Pawn (Endgame Column)" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/chess-graph/id/source/knight-versus-pawn/s5> <https://schema.org/url> "https://www.charlottechesscenter.org/post/knight-vs-pawn" .
 <https://github.com/john1hsu/chess-graph/id/source/kriegspiel/s1> <http://purl.org/dc/terms/publisher> "Franco Pratesi (article, naibi.net)" .
 <https://github.com/john1hsu/chess-graph/id/source/kriegspiel/s1> <http://purl.org/dc/terms/title> "Kriegspiel" .
 <https://github.com/john1hsu/chess-graph/id/source/kriegspiel/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

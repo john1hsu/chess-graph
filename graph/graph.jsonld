@@ -3557,6 +3557,92 @@
       ]
     },
     {
+      "@id": "kt:knight-versus-pawn",
+      "@type": "kto:EndgameType",
+      "skos:prefLabel": "Knight versus pawn",
+      "skos:definition": "The endgame of king and knight against king and a single pawn. A lone knight can usually stop the pawn if it reaches a square on the pawn's path or has a forking check ready for the new queen, but a rook's pawn near the corner is its hardest opponent; the knight's side almost never wins, except by a rare mate when the defending king is shut in front of its own rook's pawn.",
+      "kto:domain": "endgames",
+      "dcterms:created": "2026-12-09",
+      "kto:verified": "2026-12-09",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The 100 Endgames You Must Know Workbook (excerpt: contents and solutions to chapter 2, Knight vs. pawn)",
+          "dcterms:publisher": "Jesús de la Villa, New In Chess (2019)",
+          "schema:url": "https://www.newinchess.com/media/wysiwyg/product_pdf/9076.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Dvoretsky's Endgame Manual, fourth edition (excerpt: contents and chapter 3)",
+          "dcterms:publisher": "Mark Dvoretsky, Russell Enterprises (2014); excerpt hosted by New In Chess",
+          "schema:url": "https://www.newinchess.com/media/wysiwyg/product_pdf/2703.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Knight Endgames (excerpt: contents and sample pages)",
+          "dcterms:publisher": "Vlado Kovačević, Chess Fortress (2024); excerpt hosted by De Beste Zet",
+          "schema:url": "https://www.debestezet.nl/catalog/images/PDF/Knight%20Endgames.pdf",
+          "kto:sourceType": "book"
+        },
+        {
+          "dcterms:title": "Pandolfini's Puzzler #59: A Knight Can Stop a Pawn",
+          "dcterms:publisher": "Chess.com",
+          "schema:url": "https://www.chess.com/article/view/pandolfinis-puzzler-59-a-knight-can-stop-a-pawn",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "Knight vs Pawn (Endgame Column)",
+          "dcterms:publisher": "Charlotte Chess Center",
+          "schema:url": "https://www.charlottechesscenter.org/post/knight-vs-pawn",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/endgames/knight-versus-pawn.md",
+      "skos:altLabel": [
+        "Knight against pawn",
+        "Knight vs pawn",
+        "Knight vs. pawn",
+        "Knight versus one pawn",
+        "Knight against a lone pawn",
+        "Knight vs. one pawn"
+      ],
+      "kto:fen": "8/8/8/8/8/8/p1K5/k1N5 w - - 0 1",
+      "skos:broader": [
+        {
+          "@id": "kt:chess-endgame"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:queen-versus-pawn"
+        },
+        {
+          "@id": "kt:rook-versus-pawn"
+        },
+        {
+          "@id": "kt:two-knights-versus-pawn"
+        },
+        {
+          "@id": "kt:knight-versus-bishop"
+        },
+        {
+          "@id": "kt:passed-pawn"
+        },
+        {
+          "@id": "kt:stalemate"
+        }
+      ],
+      "kto:usesTechnique": [
+        {
+          "@id": "kt:fork"
+        },
+        {
+          "@id": "kt:domination"
+        }
+      ]
+    },
+    {
       "@id": "kt:lucena-position",
       "@type": "kto:EndgameType",
       "skos:prefLabel": "Lucena position",
