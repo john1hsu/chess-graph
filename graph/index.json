@@ -4814,6 +4814,31 @@
     ]
   },
   {
+    "id": "kt:numeric-annotation-glyphs",
+    "title": "Numeric Annotation Glyphs",
+    "aliases": [
+      "NAG",
+      "NAGs",
+      "Numeric Annotation Glyph",
+      "PGN annotation glyphs",
+      "PGN NAGs"
+    ],
+    "type": "Notation",
+    "domain": "rules-and-notation",
+    "file": "articles/rules-and-notation/numeric-annotation-glyphs.md",
+    "created": "2026-12-10",
+    "verified": "2026-12-10",
+    "volatile": false,
+    "status": "current",
+    "source_urls": [
+      "https://opensource.apple.com/source/Chess/Chess-105.0.14/Documentation/PGN-Standard.txt.auto.html",
+      "https://scidvspc.sourceforge.net/doc/NAGs.htm",
+      "https://www.unicode.org/L2/L2017/17033r2-n4783r2-chess-notation.pdf",
+      "https://help.chessbase.com/cbase/17/eng/commentary_symbols.htm",
+      "https://en.chessbase.com/post/the-universal-chess-language-of-the-informant-part-3"
+    ]
+  },
+  {
     "id": "kt:open-file",
     "title": "Open file",
     "aliases": [

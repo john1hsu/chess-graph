@@ -5418,6 +5418,33 @@
 <https://github.com/john1hsu/chess-graph/id/null-move-pruning> <https://github.com/john1hsu/chess-graph/ontology#fen> "8/8/8/3pK3/2kP4/8/8/8 w - - 0 1" .
 <https://github.com/john1hsu/chess-graph/id/null-move-pruning> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/null-move-pruning> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-19" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Notation> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2000/01/rdf-schema#label> "Numeric Annotation Glyphs" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#altLabel> "NAG" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#altLabel> "NAGs" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#altLabel> "Numeric Annotation Glyph" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#altLabel> "PGN NAGs" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#altLabel> "PGN annotation glyphs" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/portable-game-notation> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#definition> "The PGN standard's language-independent way of storing evaluation symbols: a dollar sign followed by a number from 0 to 255, where $1–$9 judge the move just played, $10–$135 describe the position and $136–$139 describe time pressure, so that software can display the familiar \"!\", \"?\", \"+-\" and Informant-style signs." .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#prefLabel> "Numeric Annotation Glyphs" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/annotating-your-games> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/chess-informant> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/chess-notation> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/initiative> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/zugzwang> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/steven-j-edwards> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#domain> "rules-and-notation" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#influencedBy> <https://github.com/john1hsu/chess-graph/id/chess-informant> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#partOf> <https://github.com/john1hsu/chess-graph/id/portable-game-notation> .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/numeric-annotation-glyphs> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-10" .
 <https://github.com/john1hsu/chess-graph/id/open-file> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/chess-graph/id/open-file> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#StrategicConcept> .
 <https://github.com/john1hsu/chess-graph/id/open-file> <http://www.w3.org/2000/01/rdf-schema#label> "Open file" .
@@ -12860,6 +12887,31 @@
 <https://github.com/john1hsu/chess-graph/id/source/null-move-pruning/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/null-move-pruning/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
 <https://github.com/john1hsu/chess-graph/id/source/null-move-pruning/s6> <https://schema.org/url> "https://people.csail.mit.edu/heinz/iccaj_db/node4.html" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> <http://purl.org/dc/terms/publisher> "Steven J. Edwards (coordinator), rec.games.chess; copy distributed with Apple's Chess application" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> <http://purl.org/dc/terms/title> "Standard: Portable Game Notation Specification and Implementation Guide (revised 1994-03-12), sections 8.2.3.8, 8.2.4 and 10" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s1> <https://schema.org/url> "https://opensource.apple.com/source/Chess/Chess-105.0.14/Documentation/PGN-Standard.txt.auto.html" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> <http://purl.org/dc/terms/publisher> "Scid vs. PC documentation" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> <http://purl.org/dc/terms/title> "Numeric Annotation Glyphs (NAGs)" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "official-project" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s2> <https://schema.org/url> "https://scidvspc.sourceforge.net/doc/NAGs.htm" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> <http://purl.org/dc/terms/publisher> "Michael Everson and Garth Wallace, Unicode Technical Committee document register" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> <http://purl.org/dc/terms/title> "Proposal to encode symbols for chess notation (ISO/IEC JTC1/SC2/WG2 N4783R2, L2/17-033R2)" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s3> <https://schema.org/url> "https://www.unicode.org/L2/L2017/17033r2-n4783r2-chess-notation.pdf" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> <http://purl.org/dc/terms/publisher> "ChessBase" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> <http://purl.org/dc/terms/title> "Commentary symbols (ChessBase 17 help)" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s4> <https://schema.org/url> "https://help.chessbase.com/cbase/17/eng/commentary_symbols.htm" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> <http://purl.org/dc/terms/publisher> "Diana Mihajlova, ChessBase News (2021-03-12)" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> <http://purl.org/dc/terms/title> "The universal chess language of the Informant, part 3" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/numeric-annotation-glyphs/s5> <https://schema.org/url> "https://en.chessbase.com/post/the-universal-chess-language-of-the-informant-part-3" .
 <https://github.com/john1hsu/chess-graph/id/source/open-file/s1> <http://purl.org/dc/terms/publisher> "Chess.com (Chess Terms)" .
 <https://github.com/john1hsu/chess-graph/id/source/open-file/s1> <http://purl.org/dc/terms/title> "Chess File" .
 <https://github.com/john1hsu/chess-graph/id/source/open-file/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .

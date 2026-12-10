@@ -8,12 +8,12 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:history-of-computer-chess` | `kt:claude-shannon`, `kt:computer-chess`, `kt:ken-thompson`, `kt:deep-blue-versus-kasparov`, `kt:the-turk`, `kt:allen-newell`, `kt:herbert-simon` |
 | `kt:hikaru-nakamura` | `kt:norway-chess`, `kt:kings-indian-defence`, `kt:fabiano-caruana` |
 | `kt:killer-heuristic` | `kt:history-heuristic`, `kt:history-heuristic`, `kt:move-ordering` |
-| `kt:numeric-annotation-glyphs` | `kt:chess-notation`, `kt:portable-game-notation`, `kt:annotating-your-games` |
 | `kt:richard-reti` | `kt:hypermodernism`, `kt:reti-endgame-study`, `kt:reti-endgame-study` |
 | `kt:albert-zobrist` | `kt:zobrist-hashing`, `kt:zobrist-hashing` |
 | `kt:alexander-kotov` | `kt:calculation`, `kt:candidate-moves` |
 | `kt:alexander-morozevich` | `kt:albin-countergambit`, `kt:chigorin-defence` |
 | `kt:bratko-kopec-test` | `kt:extended-position-description`, `kt:steven-j-edwards` |
+| `kt:chess-informant` | `kt:numeric-annotation-glyphs`, `kt:numeric-annotation-glyphs` |
 | `kt:counting-in-pawn-races` | `kt:queen-versus-pawn`, `kt:rule-of-the-square` |
 | `kt:deep-blue` | `kt:singular-extensions`, `kt:deep-blue-versus-kasparov` |
 | `kt:four-pawns-attack` | `kt:alekhines-defence`, `kt:kings-indian-defence` |

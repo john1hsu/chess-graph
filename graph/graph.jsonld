@@ -20512,6 +20512,94 @@
       ]
     },
     {
+      "@id": "kt:numeric-annotation-glyphs",
+      "@type": "kto:Notation",
+      "skos:prefLabel": "Numeric Annotation Glyphs",
+      "skos:definition": "The PGN standard's language-independent way of storing evaluation symbols: a dollar sign followed by a number from 0 to 255, where $1–$9 judge the move just played, $10–$135 describe the position and $136–$139 describe time pressure, so that software can display the familiar \"!\", \"?\", \"+-\" and Informant-style signs.",
+      "kto:domain": "rules-and-notation",
+      "dcterms:created": "2026-12-10",
+      "kto:verified": "2026-12-10",
+      "kto:status": "current",
+      "kto:volatile": false,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Standard: Portable Game Notation Specification and Implementation Guide (revised 1994-03-12), sections 8.2.3.8, 8.2.4 and 10",
+          "dcterms:publisher": "Steven J. Edwards (coordinator), rec.games.chess; copy distributed with Apple's Chess application",
+          "schema:url": "https://opensource.apple.com/source/Chess/Chess-105.0.14/Documentation/PGN-Standard.txt.auto.html",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "Numeric Annotation Glyphs (NAGs)",
+          "dcterms:publisher": "Scid vs. PC documentation",
+          "schema:url": "https://scidvspc.sourceforge.net/doc/NAGs.htm",
+          "kto:sourceType": "official-project"
+        },
+        {
+          "dcterms:title": "Proposal to encode symbols for chess notation (ISO/IEC JTC1/SC2/WG2 N4783R2, L2/17-033R2)",
+          "dcterms:publisher": "Michael Everson and Garth Wallace, Unicode Technical Committee document register",
+          "schema:url": "https://www.unicode.org/L2/L2017/17033r2-n4783r2-chess-notation.pdf",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "Commentary symbols (ChessBase 17 help)",
+          "dcterms:publisher": "ChessBase",
+          "schema:url": "https://help.chessbase.com/cbase/17/eng/commentary_symbols.htm",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "The universal chess language of the Informant, part 3",
+          "dcterms:publisher": "Diana Mihajlova, ChessBase News (2021-03-12)",
+          "schema:url": "https://en.chessbase.com/post/the-universal-chess-language-of-the-informant-part-3",
+          "kto:sourceType": "publication"
+        }
+      ],
+      "kto:file": "articles/rules-and-notation/numeric-annotation-glyphs.md",
+      "skos:altLabel": [
+        "NAG",
+        "NAGs",
+        "Numeric Annotation Glyph",
+        "PGN annotation glyphs",
+        "PGN NAGs"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:portable-game-notation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:chess-notation"
+        },
+        {
+          "@id": "kt:annotating-your-games"
+        },
+        {
+          "@id": "kt:zugzwang"
+        },
+        {
+          "@id": "kt:initiative"
+        },
+        {
+          "@id": "kt:chess-informant"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:portable-game-notation"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:chess-informant"
+        }
+      ],
+      "kto:developedBy": [
+        {
+          "@id": "kt:steven-j-edwards"
+        }
+      ]
+    },
+    {
       "@id": "kt:pawn-promotion",
       "@type": "kto:Rule",
       "skos:prefLabel": "Pawn promotion",
