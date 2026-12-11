@@ -7608,6 +7608,112 @@
       ]
     },
     {
+      "@id": "kt:world-chess-hall-of-fame",
+      "@type": "kto:Organization",
+      "skos:prefLabel": "World Chess Hall of Fame",
+      "skos:definition": "A non-profit chess museum in the Central West End of Saint Louis, Missouri, founded by the United States Chess Federation in 1986 and open in Saint Louis since September 2011; it houses both the U.S. and the World Chess Halls of Fame and stages exhibitions on chess history, art and culture.",
+      "kto:domain": "events-and-organizations",
+      "dcterms:created": "2026-12-11",
+      "kto:verified": "2026-12-11",
+      "kto:status": "current",
+      "kto:volatile": true,
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Our History",
+          "dcterms:publisher": "World Chess Hall of Fame",
+          "schema:url": "https://worldchesshof.org/about/history",
+          "kto:sourceType": "archive"
+        },
+        {
+          "dcterms:title": "About",
+          "dcterms:publisher": "World Chess Hall of Fame",
+          "schema:url": "https://worldchesshof.org/about/",
+          "kto:sourceType": "archive"
+        },
+        {
+          "dcterms:title": "World Chess Hall of Fame: Grand Opening!",
+          "dcterms:publisher": "U.S. Chess Trust",
+          "schema:url": "https://www.uschesstrust.org/hall-of-fame/world-chess-hall-of-fame/",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "U.S. and World Chess Halls of Fame and Highlights from the Permanent Collection, Part I (exhibition, 9 September 2011 – 12 February 2012)",
+          "dcterms:publisher": "World Chess Hall of Fame",
+          "schema:url": "https://worldchesshof.org/exhibit/us-and-world-chess-halls-fame-and-highlights-permanent-collection-part-i",
+          "kto:sourceType": "archive"
+        },
+        {
+          "dcterms:title": "World Chess Hall of Fame (inductee listing, page 4)",
+          "dcterms:publisher": "World Chess Hall of Fame",
+          "schema:url": "https://worldchesshof.org/halls-of-fame/world-chess-hall-of-fame/page/4/",
+          "kto:sourceType": "archive"
+        },
+        {
+          "dcterms:title": "Geller and Kramnik among inductees to the 2024 World Chess Hall of Fame",
+          "dcterms:publisher": "ChessBase Newsroom, 5 October 2024",
+          "schema:url": "https://en.chessbase.com/newsroom/post/inductees-world-chess-hall-of-fame-2024?page=0",
+          "kto:sourceType": "publication"
+        },
+        {
+          "dcterms:title": "World No. 3 Fabiano Caruana Wins Fifth U.S. Chess Championship; Carissa Yip Captures Fourth U.S. Women's Championship Title",
+          "dcterms:publisher": "Saint Louis Chess Club press release, Business Wire, 27 October 2025",
+          "schema:url": "https://www.businesswire.com/news/home/20251027310496/en",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "World's largest chess piece is 53 times bigger than a regular king",
+          "dcterms:publisher": "Kristen Stephenson, Guinness World Records, 15 August 2018",
+          "schema:url": "https://www.guinnessworldrecords.com/news/2018/8/worlds-largest-chess-piece-is-53-times-bigger-than-a-regular-king-536655",
+          "kto:sourceType": "primary-record"
+        },
+        {
+          "dcterms:title": "World Chess Hall of Fame hosts new exhibition \"Clash for the Crown\"",
+          "dcterms:publisher": "FIDE, 12 April 2024",
+          "schema:url": "https://www.fide.com/?p=26580",
+          "kto:sourceType": "governing-body"
+        }
+      ],
+      "kto:file": "articles/events-and-organizations/world-chess-hall-of-fame.md",
+      "skos:altLabel": [
+        "WCHOF",
+        "World Chess Hall of Fame and Galleries",
+        "World Chess Hall of Fame and Sidney Samole Museum",
+        "U.S. Chess Hall of Fame and Museum"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:chess-organizations"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:saint-louis-chess-club"
+        },
+        {
+          "@id": "kt:us-chess"
+        },
+        {
+          "@id": "kt:fide"
+        },
+        {
+          "@id": "kt:world-chess-championship"
+        },
+        {
+          "@id": "kt:world-chess-championship-1886"
+        }
+      ],
+      "kto:developedBy": [
+        {
+          "@id": "kt:us-chess"
+        }
+      ],
+      "kto:organizedBy": [
+        {
+          "@id": "kt:us-chess-trust"
+        }
+      ]
+    },
+    {
       "@id": "kt:world-federation-for-chess-composition",
       "@type": "kto:Organization",
       "skos:prefLabel": "World Federation for Chess Composition",

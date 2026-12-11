@@ -7538,6 +7538,34 @@
     ]
   },
   {
+    "id": "kt:world-chess-hall-of-fame",
+    "title": "World Chess Hall of Fame",
+    "aliases": [
+      "WCHOF",
+      "World Chess Hall of Fame and Galleries",
+      "World Chess Hall of Fame and Sidney Samole Museum",
+      "U.S. Chess Hall of Fame and Museum"
+    ],
+    "type": "Organization",
+    "domain": "events-and-organizations",
+    "file": "articles/events-and-organizations/world-chess-hall-of-fame.md",
+    "created": "2026-12-11",
+    "verified": "2026-12-11",
+    "volatile": true,
+    "status": "current",
+    "source_urls": [
+      "https://worldchesshof.org/about/history",
+      "https://worldchesshof.org/about/",
+      "https://www.uschesstrust.org/hall-of-fame/world-chess-hall-of-fame/",
+      "https://worldchesshof.org/exhibit/us-and-world-chess-halls-fame-and-highlights-permanent-collection-part-i",
+      "https://worldchesshof.org/halls-of-fame/world-chess-hall-of-fame/page/4/",
+      "https://en.chessbase.com/newsroom/post/inductees-world-chess-hall-of-fame-2024?page=0",
+      "https://www.businesswire.com/news/home/20251027310496/en",
+      "https://www.guinnessworldrecords.com/news/2018/8/worlds-largest-chess-piece-is-53-times-bigger-than-a-regular-king-536655",
+      "https://www.fide.com/?p=26580"
+    ]
+  },
+  {
     "id": "kt:world-federation-for-chess-composition",
     "title": "World Federation for Chess Composition",
     "aliases": [

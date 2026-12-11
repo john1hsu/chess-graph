@@ -16007,6 +16007,51 @@
 <https://github.com/john1hsu/chess-graph/id/source/world-chess-championship/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
 <https://github.com/john1hsu/chess-graph/id/source/world-chess-championship/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
 <https://github.com/john1hsu/chess-graph/id/source/world-chess-championship/s6> <https://schema.org/url> "https://www.fide.com/geneva-to-host-fide-world-championship-match-2026/" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> <http://purl.org/dc/terms/publisher> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> <http://purl.org/dc/terms/title> "Our History" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> <https://schema.org/url> "https://worldchesshof.org/about/history" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> <http://purl.org/dc/terms/publisher> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> <http://purl.org/dc/terms/title> "About" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> <https://schema.org/url> "https://worldchesshof.org/about/" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> <http://purl.org/dc/terms/publisher> "U.S. Chess Trust" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> <http://purl.org/dc/terms/title> "World Chess Hall of Fame: Grand Opening!" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> <https://schema.org/url> "https://www.uschesstrust.org/hall-of-fame/world-chess-hall-of-fame/" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> <http://purl.org/dc/terms/publisher> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> <http://purl.org/dc/terms/title> "U.S. and World Chess Halls of Fame and Highlights from the Permanent Collection, Part I (exhibition, 9 September 2011 – 12 February 2012)" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> <https://schema.org/url> "https://worldchesshof.org/exhibit/us-and-world-chess-halls-fame-and-highlights-permanent-collection-part-i" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> <http://purl.org/dc/terms/publisher> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> <http://purl.org/dc/terms/title> "World Chess Hall of Fame (inductee listing, page 4)" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "archive" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> <https://schema.org/url> "https://worldchesshof.org/halls-of-fame/world-chess-hall-of-fame/page/4/" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> <http://purl.org/dc/terms/publisher> "ChessBase Newsroom, 5 October 2024" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> <http://purl.org/dc/terms/title> "Geller and Kramnik among inductees to the 2024 World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "publication" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> <https://schema.org/url> "https://en.chessbase.com/newsroom/post/inductees-world-chess-hall-of-fame-2024?page=0" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> <http://purl.org/dc/terms/publisher> "Saint Louis Chess Club press release, Business Wire, 27 October 2025" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> <http://purl.org/dc/terms/title> "World No. 3 Fabiano Caruana Wins Fifth U.S. Chess Championship; Carissa Yip Captures Fourth U.S. Women's Championship Title" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> <https://schema.org/url> "https://www.businesswire.com/news/home/20251027310496/en" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> <http://purl.org/dc/terms/publisher> "Kristen Stephenson, Guinness World Records, 15 August 2018" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> <http://purl.org/dc/terms/title> "World's largest chess piece is 53 times bigger than a regular king" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "primary-record" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> <https://schema.org/url> "https://www.guinnessworldrecords.com/news/2018/8/worlds-largest-chess-piece-is-53-times-bigger-than-a-regular-king-536655" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> <http://purl.org/dc/terms/publisher> "FIDE, 12 April 2024" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> <http://purl.org/dc/terms/title> "World Chess Hall of Fame hosts new exhibition \"Clash for the Crown\"" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> <https://github.com/john1hsu/chess-graph/ontology#sourceType> "governing-body" .
+<https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> <https://schema.org/url> "https://www.fide.com/?p=26580" .
 <https://github.com/john1hsu/chess-graph/id/source/world-federation-for-chess-composition/s1> <http://purl.org/dc/terms/publisher> "Klaus Wenda, World Federation for Chess Composition (wfcc.ch, September 2007)" .
 <https://github.com/john1hsu/chess-graph/id/source/world-federation-for-chess-composition/s1> <http://purl.org/dc/terms/title> "The 50th Anniversary Meeting of the Permanent Commission of the FIDÉ for Chess Composition (PCCC)" .
 <https://github.com/john1hsu/chess-graph/id/source/world-federation-for-chess-composition/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Source> .
@@ -17412,6 +17457,35 @@
 <https://github.com/john1hsu/chess-graph/id/world-chess-championship> <https://github.com/john1hsu/chess-graph/ontology#sanctionedBy> <https://github.com/john1hsu/chess-graph/id/fide> .
 <https://github.com/john1hsu/chess-graph/id/world-chess-championship> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
 <https://github.com/john1hsu/chess-graph/id/world-chess-championship> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-11-08" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Organization> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2000/01/rdf-schema#label> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#altLabel> "U.S. Chess Hall of Fame and Museum" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#altLabel> "WCHOF" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#altLabel> "World Chess Hall of Fame and Galleries" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#altLabel> "World Chess Hall of Fame and Sidney Samole Museum" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/chess-graph/id/chess-organizations> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#definition> "A non-profit chess museum in the Central West End of Saint Louis, Missouri, founded by the United States Chess Federation in 1986 and open in Saint Louis since September 2011; it houses both the U.S. and the World Chess Halls of Fame and stages exhibitions on chess history, art and culture." .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#prefLabel> "World Chess Hall of Fame" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/fide> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/saint-louis-chess-club> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/us-chess> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/world-chess-championship-1886> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/chess-graph/id/world-chess-championship> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s1> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s2> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s3> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s4> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s5> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s6> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s7> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s8> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/chess-graph/id/source/world-chess-hall-of-fame/s9> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <https://github.com/john1hsu/chess-graph/ontology#developedBy> <https://github.com/john1hsu/chess-graph/id/us-chess> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <https://github.com/john1hsu/chess-graph/ontology#domain> "events-and-organizations" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <https://github.com/john1hsu/chess-graph/ontology#organizedBy> <https://github.com/john1hsu/chess-graph/id/us-chess-trust> .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <https://github.com/john1hsu/chess-graph/ontology#status> "current" .
+<https://github.com/john1hsu/chess-graph/id/world-chess-hall-of-fame> <https://github.com/john1hsu/chess-graph/ontology#verified> "2026-12-11" .
 <https://github.com/john1hsu/chess-graph/id/world-federation-for-chess-composition> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/chess-graph/id/world-federation-for-chess-composition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/chess-graph/ontology#Organization> .
 <https://github.com/john1hsu/chess-graph/id/world-federation-for-chess-composition> <http://www.w3.org/2000/01/rdf-schema#label> "World Federation for Chess Composition" .

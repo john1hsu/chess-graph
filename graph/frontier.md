@@ -38,7 +38,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:scout-algorithm` | `kt:principal-variation-search`, `kt:principal-variation-search` |
 | `kt:staunton-chess-set` | `kt:lewis-chessmen`, `kt:howard-staunton` |
 | `kt:william-chase` | `kt:chunking-theory`, `kt:epam` |
-| `kt:world-chess-hall-of-fame` | `kt:saint-louis-chess-club`, `kt:sam-loyd` |
 | `kt:abstract-strategy-game` | `kt:chess` |
 | `kt:adolf-albin` | `kt:albin-countergambit` |
 | `kt:akiba-rubinstein` | `kt:san-remo-1930` |
@@ -254,6 +253,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:torre-versus-lasker-moscow-1925` | `kt:windmill` |
 | `kt:transposition` | `kt:opening-repertoire` |
 | `kt:two-knights-defence` | `kt:italian-game` |
+| `kt:us-chess-trust` | `kt:world-chess-hall-of-fame` |
 | `kt:us-womens-chess-championship` | `kt:us-chess-championship` |
 | `kt:vaishali-rameshbabu` | `kt:ju-wenjun` |
 | `kt:vera-menchik` | `kt:womens-world-chess-championship` |
